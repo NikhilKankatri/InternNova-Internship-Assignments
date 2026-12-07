@@ -1,0 +1,32 @@
+
+# Datasets
+
+## Overview
+This folder contains the original dataset used to develop the Power BI dashboard for Assignment 5 – Power BI & Business Intelligence.
+
+The dataset is used for data cleaning, transformation, data modeling, visualization, and business analysis.
+
+## Dataset Details
+- **File Format:** Excel (.xlsx) or CSV (.csv)
+- **Purpose:** Business performance and customer analytics
+- **Usage:** Power BI dashboard development and data analysis
+
+## Data Preparation
+The dataset was used to:
+- Import data into Power BI.
+- Inspect columns and data types.
+- Identify missing and duplicate values.
+- Clean and prepare data using Power Query.
+- Build relationships between tables.
+- Create visualizations and business insights.
+
+## Tools Used
+- Microsoft Excel
+- Microsoft Power BI
+- Power Query
+
+## Note
+The original dataset is included for reference and to support the analysis performed in the Power BI dashboard.
+
+## Author
+**Nikhil Kankatri**
