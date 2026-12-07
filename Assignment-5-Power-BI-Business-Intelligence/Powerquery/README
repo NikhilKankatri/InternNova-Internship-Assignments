@@ -1,0 +1,38 @@
+
+# Power Query – Data Cleaning and Transformation
+
+## Overview
+This folder contains the documentation and supporting files related to data cleaning and transformation performed using Power Query in Assignment 5 – Power BI & Business Intelligence.
+
+Power Query is used to prepare raw data before creating reports and dashboards in Power BI.
+
+## Tasks Performed
+- Imported datasets into Power Query Editor.
+- Inspected tables, columns, and data types.
+- Identified and handled missing values.
+- Checked and removed duplicate records where required.
+- Corrected data types.
+- Renamed columns for better understanding.
+- Removed unnecessary columns.
+- Applied data transformation steps.
+- Prepared clean data for analysis and visualization.
+
+## Key Concepts Covered
+- Data Cleaning
+- Data Transformation
+- Handling Missing Values
+- Removing Duplicates
+- Changing Data Types
+- Renaming Columns
+- Removing Unnecessary Columns
+- Applied Steps
+
+## Tools Used
+- Microsoft Power BI Desktop
+- Power Query Editor
+
+## Purpose
+The main purpose of using Power Query is to convert raw data into a clean and organized format so that it can be used for data modeling, DAX calculations, and dashboard development.
+
+## Author
+**Nikhil Kankatri**
