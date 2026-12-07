@@ -1,0 +1,35 @@
+
+# Power BI Dashboard
+
+## Overview
+This folder contains the Power BI dashboard developed as part of Assignment 5 – Power BI & Business Intelligence.
+
+The dashboard analyzes business performance and customer data using interactive visualizations and key performance indicators (KPIs).
+
+## Files Included
+
+| File | Description |
+|---|---|
+| Business Performance & Customer Analytics.pbix | Power BI dashboard project file |
+| Business Performance & Customer Analytics.png | Dashboard screenshot |
+| Business Performance & Customer Analytics.mp4 | Dashboard demonstration video |
+
+## Dashboard Features
+- Business performance analysis
+- Customer analytics
+- Sales and profitability analysis
+- KPI cards for important business metrics
+- Interactive charts and visualizations
+- Filters and slicers for data exploration
+- Category and regional performance analysis
+
+## Tools Used
+- Microsoft Power BI Desktop
+- Power Query
+- DAX (Data Analysis Expressions)
+
+## Objective
+To create an interactive dashboard that converts business data into meaningful visual insights and supports data-driven decision-making.
+
+## Author
+**Nikhil Kankatri**
