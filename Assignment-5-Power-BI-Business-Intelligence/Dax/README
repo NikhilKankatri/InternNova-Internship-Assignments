@@ -1,0 +1,41 @@
+
+# DAX – Data Analysis Expressions
+
+## Overview
+This folder contains the DAX (Data Analysis Expressions) formulas and measures used in the Power BI dashboard for Assignment 5 – Power BI & Business Intelligence.
+
+DAX is used to perform calculations, create measures, and analyze business data in Power BI.
+
+## DAX Concepts Covered
+- Calculated Columns
+- Measures
+- SUM()
+- AVERAGE()
+- COUNTROWS()
+- MAX()
+- MIN()
+- DIVIDE()
+- Percentage Calculations
+
+## Key Calculations
+The DAX formulas are used to calculate:
+- Total Sales or Amount
+- Average Sales or Value
+- Total Number of Records
+- Maximum and Minimum Values
+- Percentage-based metrics
+- Key Performance Indicators (KPIs)
+
+## Purpose
+- Perform calculations on business data.
+- Create meaningful business metrics.
+- Support dashboard visualizations.
+- Analyze business performance.
+- Generate useful insights for decision-making.
+
+## Tools Used
+- Microsoft Power BI Desktop
+- DAX (Data Analysis Expressions)
+
+## Author
+**Nikhil Kankatri**
