@@ -1,0 +1,50 @@
+// ===================================================================
+// Week 5 - DAX code (Model view / Table view > New table / column / measure)
+// ===================================================================
+
+// ---------- 1. Calendar table (Modeling > New table) ----------
+// After creating it: select the Date column > Table tools > Mark as date table.
+// Select the Month column > Column tools > Sort by column > Month Number.
+Calendar =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "MMM" ),
+    "Quarter", "Q" & QUARTER ( [Date] ),
+    "Month Year", FORMAT ( [Date], "MMM YYYY" )
+)
+
+// ---------- 2. Calculated columns (select the Sales table > New column) ----------
+Sales Amount = Sales[Quantity] * RELATED ( Products[Unit Price] ) * ( 1 - Sales[Discount] )
+
+Profit = Sales[Sales Amount] - Sales[Quantity] * RELATED ( Products[Unit Cost] )
+
+Order Size =
+IF ( Sales[Sales Amount] >= 50000, "Large",
+    IF ( Sales[Sales Amount] >= 10000, "Medium", "Small" ) )
+
+// ---------- 3. Measures (select the Sales table > New measure) ----------
+Total Sales = SUM ( Sales[Sales Amount] )
+
+Total Profit = SUM ( Sales[Profit] )
+
+Profit Margin % = DIVIDE ( [Total Profit], [Total Sales] )
+
+Total Orders = DISTINCTCOUNT ( Sales[Order ID] )
+
+Total Records = COUNTROWS ( Sales )
+
+Total Units Sold = SUM ( Sales[Quantity] )
+
+Average Order Value = DIVIDE ( [Total Sales], [Total Orders] )
+
+Max Order Value = MAX ( Sales[Sales Amount] )
+
+Min Order Value = MIN ( Sales[Sales Amount] )
+
+Sales Last Year = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( 'Calendar'[Date] ) )
+
+YoY Growth % = DIVIDE ( [Total Sales] - [Sales Last Year], [Sales Last Year] )
+
+Category Share % = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( Products[Category] ) ) )
