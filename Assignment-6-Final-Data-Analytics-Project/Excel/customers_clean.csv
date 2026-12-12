@@ -1,0 +1,1001 @@
+Customer_ID,Signup_Date,Country,Region,Age_Group,Acquisition_Channel,Device,Customer_Type
+C1846,2026-01-02,India,North,25-34,Instagram,Desktop,New
+C1465,2026-01-02,USA,International,25-34,Instagram,Mobile,New
+C1845,2026-01-02,USA,International,18-24,Organic Search,Mobile,New
+C1773,2026-01-02,India,West,25-34,Google Ads,Mobile,New
+C1575,2026-01-02,UK,International,35-44,Instagram,Mobile,New
+C1104,2026-01-02,UAE,International,35-44,Referral,Mobile,New
+C1901,2026-01-02,India,South,55+,Google Ads,Mobile,New
+C1707,2026-01-02,India,South,25-34,Google Ads,Desktop,New
+C1381,2026-01-02,India,East,35-44,Instagram,Mobile,New
+C1790,2026-01-03,India,South,18-24,LinkedIn,Mobile,New
+C1303,2026-01-03,UK,International,25-34,Referral,Mobile,New
+C1801,2026-01-03,India,West,25-34,Instagram,Mobile,New
+C1410,2026-01-04,India,South,25-34,LinkedIn,Tablet,New
+C1839,2026-01-04,UK,International,18-24,Instagram,Desktop,New
+C1889,2026-01-04,UK,International,18-24,Google Ads,Desktop,New
+C1233,2026-01-05,India,East,35-44,LinkedIn,Mobile,New
+C1478,2026-01-05,India,West,35-44,Instagram,Mobile,New
+C1415,2026-01-05,USA,International,25-34,Google Ads,Mobile,New
+C1540,2026-01-06,India,North,25-34,LinkedIn,Mobile,New
+C1821,2026-01-06,India,South,35-44,Google Ads,Desktop,New
+C1369,2026-01-06,India,West,35-44,LinkedIn,Mobile,New
+C1170,2026-01-06,India,West,25-34,LinkedIn,Desktop,New
+C1300,2026-01-06,UAE,International,18-24,Organic Search,Tablet,New
+C1272,2026-01-06,India,West,25-34,Referral,Mobile,New
+C1429,2026-01-07,India,North,55+,Google Ads,Tablet,New
+C1454,2026-01-07,India,South,35-44,Instagram,Desktop,New
+C1385,2026-01-08,India,South,45-54,Google Ads,Mobile,New
+C1830,2026-01-08,India,West,25-34,Instagram,Desktop,New
+C1787,2026-01-08,India,West,45-54,Referral,Desktop,New
+C1138,2026-01-08,UAE,International,25-34,Organic Search,Mobile,New
+C1663,2026-01-09,Singapore,International,45-54,Google Ads,Tablet,New
+C1844,2026-01-09,India,South,35-44,Instagram,Desktop,New
+C1147,2026-01-09,India,East,18-24,LinkedIn,Desktop,New
+C1970,2026-01-09,India,West,18-24,Organic Search,Mobile,New
+C1117,2026-01-10,UAE,International,45-54,Google Ads,Desktop,New
+C1328,2026-01-10,India,South,18-24,LinkedIn,Mobile,New
+C1870,2026-01-10,India,North,25-34,Google Ads,Mobile,New
+C1056,2026-01-11,India,North,25-34,Organic Search,Mobile,New
+C1817,2026-01-11,India,West,35-44,LinkedIn,Mobile,New
+C1397,2026-01-11,India,West,25-34,Instagram,Desktop,New
+C1811,2026-01-11,India,South,35-44,Google Ads,Mobile,New
+C1902,2026-01-11,India,South,25-34,Google Ads,Tablet,New
+C1352,2026-01-11,India,East,25-34,Instagram,Mobile,New
+C1250,2026-01-11,UK,International,25-34,Google Ads,Desktop,New
+C1562,2026-01-11,India,South,45-54,Instagram,Tablet,New
+C1574,2026-01-12,USA,International,25-34,LinkedIn,Desktop,New
+C1584,2026-01-13,UK,International,35-44,Referral,Mobile,New
+C1887,2026-01-13,UAE,International,25-34,Instagram,Desktop,New
+C1699,2026-01-13,India,West,55+,Referral,Mobile,New
+C1848,2026-01-13,India,South,25-34,Instagram,Mobile,New
+C1546,2026-01-13,India,North,35-44,Referral,Mobile,New
+C1858,2026-01-14,India,South,45-54,Organic Search,Mobile,New
+C1898,2026-01-14,UK,International,45-54,Google Ads,Mobile,New
+C1542,2026-01-14,India,West,25-34,Google Ads,Desktop,New
+C1619,2026-01-15,India,South,45-54,Google Ads,Desktop,New
+C1150,2026-01-15,India,North,35-44,Unknown,Mobile,New
+C1279,2026-01-16,UAE,International,45-54,Instagram,Mobile,New
+C1036,2026-01-16,India,East,18-24,Referral,Mobile,New
+C1387,2026-01-17,India,South,45-54,Google Ads,Mobile,New
+C1045,2026-01-17,India,West,25-34,Instagram,Desktop,New
+C1518,2026-01-17,UK,International,55+,Organic Search,Desktop,New
+C1899,2026-01-18,India,South,45-54,Referral,Desktop,New
+C1659,2026-01-18,India,East,25-34,Google Ads,Desktop,New
+C1069,2026-01-19,India,North,55+,Referral,Desktop,New
+C1217,2026-01-20,India,North,45-54,Google Ads,Mobile,New
+C1439,2026-01-20,UK,International,25-34,Organic Search,Mobile,New
+C1127,2026-01-20,Singapore,International,45-54,Instagram,Mobile,New
+C1678,2026-01-21,India,West,35-44,Instagram,Mobile,New
+C1246,2026-01-21,India,North,25-34,Google Ads,Mobile,New
+C1753,2026-01-21,India,South,25-34,Organic Search,Desktop,New
+C1280,2026-01-21,UK,International,35-44,LinkedIn,Desktop,New
+C1881,2026-01-21,India,South,35-44,Google Ads,Mobile,New
+C1007,2026-01-21,India,South,35-44,Organic Search,Mobile,New
+C1431,2026-01-21,India,East,45-54,Referral,Desktop,New
+C1001,2026-01-22,UAE,International,18-24,Referral,Desktop,New
+C1196,2026-01-22,India,South,35-44,Instagram,Desktop,New
+C1695,2026-01-22,UK,International,45-54,Organic Search,Desktop,New
+C1172,2026-01-22,India,South,35-44,Instagram,Desktop,New
+C1826,2026-01-22,UK,International,25-34,Google Ads,Desktop,New
+C1728,2026-01-22,India,North,55+,Google Ads,Mobile,New
+C1010,2026-01-23,India,North,45-54,Organic Search,Mobile,New
+C1359,2026-01-23,India,North,25-34,LinkedIn,Desktop,New
+C1033,2026-01-23,India,South,25-34,Referral,Desktop,New
+C1581,2026-01-23,India,South,18-24,Referral,Mobile,New
+C1133,2026-01-23,India,West,55+,Organic Search,Mobile,New
+C1951,2026-01-23,Singapore,International,18-24,Instagram,Tablet,New
+C1376,2026-01-23,UK,International,35-44,Referral,Mobile,New
+C1910,2026-01-23,UAE,International,55+,LinkedIn,Mobile,New
+C1791,2026-01-24,India,West,35-44,Google Ads,Mobile,New
+C1218,2026-01-24,India,South,35-44,Referral,Mobile,New
+C1977,2026-01-24,India,West,35-44,Instagram,Mobile,New
+C1243,2026-01-24,UK,International,55+,LinkedIn,Mobile,New
+C1700,2026-01-24,UAE,International,35-44,LinkedIn,Mobile,New
+C1087,2026-01-24,India,East,35-44,Google Ads,Desktop,New
+C1674,2026-01-24,UAE,International,25-34,LinkedIn,Mobile,New
+C1580,2026-01-25,India,West,45-54,Referral,Mobile,New
+C1891,2026-01-25,USA,International,35-44,Instagram,Mobile,New
+C1588,2026-01-25,UAE,International,18-24,Google Ads,Mobile,New
+C1460,2026-01-26,India,North,35-44,Instagram,Mobile,New
+C1818,2026-01-26,India,East,25-34,Google Ads,Mobile,New
+C1171,2026-01-26,India,West,45-54,LinkedIn,Tablet,New
+C1258,2026-01-26,USA,International,35-44,Referral,Desktop,New
+C1516,2026-01-26,India,North,18-24,Instagram,Mobile,New
+C1583,2026-01-26,USA,International,25-34,Instagram,Mobile,New
+C1322,2026-01-27,India,South,25-34,Organic Search,Mobile,New
+C1480,2026-01-27,India,West,25-34,Instagram,Mobile,New
+C1808,2026-01-27,India,South,35-44,Referral,Mobile,New
+C1310,2026-01-27,USA,International,55+,Google Ads,Desktop,New
+C1873,2026-01-28,India,East,25-34,Referral,Mobile,New
+C1120,2026-01-28,India,East,25-34,LinkedIn,Mobile,New
+C1501,2026-01-28,India,West,55+,LinkedIn,Desktop,New
+C1497,2026-01-29,India,North,25-34,Instagram,Desktop,New
+C1198,2026-01-29,India,South,25-34,Google Ads,Mobile,New
+C1778,2026-01-29,India,East,25-34,Organic Search,Desktop,New
+C1538,2026-01-29,India,South,18-24,Organic Search,Mobile,New
+C1946,2026-01-29,India,North,35-44,Referral,Mobile,New
+C1365,2026-01-29,India,West,25-34,Organic Search,Desktop,New
+C1726,2026-01-29,UK,International,18-24,Referral,Tablet,New
+C1313,2026-01-29,USA,International,18-24,LinkedIn,Mobile,New
+C1418,2026-01-30,India,South,45-54,Referral,Desktop,New
+C1724,2026-01-30,India,North,25-34,LinkedIn,Desktop,New
+C1783,2026-01-30,India,South,35-44,Google Ads,Mobile,New
+C1386,2026-01-30,India,South,18-24,Referral,Mobile,New
+C1784,2026-01-30,India,North,35-44,Google Ads,Mobile,New
+C1863,2026-01-30,India,South,25-34,Organic Search,Mobile,New
+C1436,2026-01-31,India,South,25-34,Referral,Mobile,New
+C1157,2026-01-31,UK,International,18-24,Instagram,Desktop,New
+C1874,2026-01-31,Singapore,International,25-34,Instagram,Desktop,New
+C1018,2026-02-01,UAE,International,55+,Instagram,Desktop,New
+C1705,2026-02-01,India,South,25-34,Instagram,Mobile,New
+C1759,2026-02-01,India,South,35-44,Organic Search,Desktop,New
+C1221,2026-02-01,India,South,25-34,Google Ads,Mobile,New
+C1074,2026-02-01,UAE,International,35-44,Google Ads,Mobile,New
+C1945,2026-02-01,India,South,18-24,Organic Search,Mobile,New
+C1434,2026-02-01,UAE,International,25-34,Organic Search,Desktop,New
+C1604,2026-02-02,Singapore,International,35-44,Referral,Mobile,New
+C1948,2026-02-02,India,North,25-34,Instagram,Desktop,New
+C1414,2026-02-02,USA,International,35-44,Google Ads,Desktop,New
+C1443,2026-02-02,India,West,25-34,Google Ads,Mobile,New
+C1670,2026-02-02,India,West,25-34,Referral,Mobile,New
+C1100,2026-02-03,India,West,35-44,LinkedIn,Unknown,New
+C1620,2026-02-03,UK,International,35-44,LinkedIn,Mobile,New
+C1682,2026-02-03,India,North,18-24,Organic Search,Mobile,New
+C1823,2026-02-03,India,East,35-44,LinkedIn,Mobile,New
+C1721,2026-02-03,India,South,35-44,Instagram,Tablet,New
+C1118,2026-02-03,India,North,55+,Organic Search,Mobile,New
+C1306,2026-02-04,India,South,35-44,Instagram,Desktop,New
+C1528,2026-02-04,India,West,25-34,LinkedIn,Mobile,New
+C1462,2026-02-04,India,North,25-34,Instagram,Mobile,New
+C1834,2026-02-04,USA,International,25-34,Referral,Mobile,New
+C1241,2026-02-04,India,North,25-34,Google Ads,Mobile,New
+C1408,2026-02-04,India,South,25-34,Instagram,Desktop,New
+C1329,2026-02-04,UK,International,25-34,Organic Search,Mobile,New
+C1769,2026-02-04,India,West,55+,Google Ads,Mobile,New
+C1752,2026-02-05,India,West,25-34,Google Ads,Mobile,New
+C1522,2026-02-05,UAE,International,45-54,Organic Search,Mobile,New
+C1975,2026-02-05,India,South,25-34,Instagram,Desktop,New
+C1256,2026-02-05,India,North,25-34,Instagram,Mobile,New
+C1924,2026-02-05,India,West,18-24,LinkedIn,Desktop,New
+C1457,2026-02-06,UAE,International,45-54,Organic Search,Mobile,New
+C1273,2026-02-06,India,West,35-44,Referral,Mobile,New
+C1357,2026-02-06,UAE,International,25-34,Organic Search,Mobile,New
+C1938,2026-02-06,India,South,25-34,Referral,Mobile,New
+C1058,2026-02-07,India,North,25-34,Organic Search,Mobile,New
+C1961,2026-02-07,UAE,International,18-24,Instagram,Mobile,New
+C1884,2026-02-07,USA,International,25-34,Referral,Mobile,New
+C1533,2026-02-07,India,West,35-44,Referral,Mobile,New
+C1536,2026-02-07,India,East,25-34,Referral,Desktop,New
+C1390,2026-02-07,India,East,18-24,Instagram,Desktop,New
+C1847,2026-02-07,India,South,35-44,Referral,Desktop,New
+C1182,2026-02-07,India,West,25-34,LinkedIn,Desktop,New
+C1750,2026-02-08,USA,International,35-44,Google Ads,Desktop,New
+C1937,2026-02-08,India,East,45-54,Organic Search,Tablet,New
+C1350,2026-02-09,USA,International,25-34,Organic Search,Tablet,New
+C1083,2026-02-09,India,East,18-24,Referral,Mobile,New
+C1178,2026-02-09,India,South,25-34,Organic Search,Mobile,New
+C1287,2026-02-09,Singapore,International,45-54,LinkedIn,Tablet,New
+C1532,2026-02-10,UAE,International,18-24,Referral,Mobile,New
+C1187,2026-02-10,India,North,35-44,Organic Search,Mobile,New
+C1623,2026-02-10,Singapore,International,25-34,Instagram,Mobile,New
+C1041,2026-02-10,USA,International,45-54,Google Ads,Desktop,New
+C1467,2026-02-10,USA,International,25-34,Google Ads,Mobile,New
+C1168,2026-02-10,USA,International,45-54,Instagram,Mobile,New
+C1703,2026-02-10,Singapore,International,18-24,LinkedIn,Mobile,New
+C1685,2026-02-11,India,North,25-34,Organic Search,Desktop,New
+C1262,2026-02-11,India,East,35-44,Organic Search,Mobile,New
+C1704,2026-02-11,UAE,International,55+,Instagram,Mobile,New
+C1411,2026-02-12,UAE,International,35-44,Google Ads,Desktop,New
+C1908,2026-02-12,India,South,55+,Instagram,Mobile,New
+C1544,2026-02-12,India,East,25-34,Google Ads,Desktop,New
+C1230,2026-02-12,India,South,35-44,Referral,Desktop,New
+C1761,2026-02-12,India,South,45-54,Referral,Tablet,New
+C1661,2026-02-12,India,South,25-34,Instagram,Mobile,New
+C1259,2026-02-12,India,North,35-44,LinkedIn,Tablet,New
+C1251,2026-02-13,India,East,25-34,Instagram,Desktop,New
+C1349,2026-02-13,India,South,25-34,LinkedIn,Mobile,New
+C1392,2026-02-13,USA,International,18-24,Organic Search,Desktop,New
+C1564,2026-02-14,India,East,45-54,Google Ads,Mobile,New
+C1912,2026-02-14,USA,International,35-44,Organic Search,Desktop,New
+C1635,2026-02-14,USA,International,25-34,Instagram,Mobile,New
+C1023,2026-02-14,India,North,18-24,Referral,Mobile,New
+C1469,2026-02-14,India,West,25-34,Organic Search,Desktop,New
+C1253,2026-02-15,India,West,25-34,Instagram,Mobile,New
+C1888,2026-02-16,India,South,25-34,Instagram,Mobile,New
+C1072,2026-02-16,UK,International,25-34,Instagram,Desktop,New
+C1523,2026-02-16,USA,International,25-34,Referral,Mobile,New
+C1398,2026-02-17,India,North,35-44,Referral,Mobile,New
+C1993,2026-02-17,India,West,18-24,Referral,Desktop,New
+C1543,2026-02-17,India,East,25-34,Organic Search,Desktop,New
+C1052,2026-02-17,India,North,25-34,Google Ads,Desktop,New
+C1102,2026-02-18,UAE,International,25-34,Instagram,Desktop,New
+C1009,2026-02-18,India,West,45-54,Organic Search,Desktop,New
+C1838,2026-02-18,India,South,35-44,LinkedIn,Mobile,New
+C1426,2026-02-18,India,South,35-44,Instagram,Mobile,New
+C1872,2026-02-19,USA,International,25-34,Google Ads,Tablet,New
+C1653,2026-02-19,India,North,25-34,LinkedIn,Mobile,New
+C1224,2026-02-19,USA,International,25-34,LinkedIn,Mobile,New
+C1664,2026-02-19,India,East,35-44,Referral,Mobile,New
+C1339,2026-02-19,India,South,35-44,Google Ads,Mobile,New
+C1735,2026-02-20,India,South,25-34,Referral,Mobile,New
+C1964,2026-02-22,India,East,18-24,Organic Search,Mobile,New
+C1142,2026-02-22,Singapore,International,25-34,Instagram,Desktop,New
+C1903,2026-02-23,USA,International,18-24,Instagram,Mobile,New
+C1976,2026-02-24,India,South,18-24,LinkedIn,Mobile,New
+C1363,2026-02-24,Singapore,International,35-44,Referral,Desktop,New
+C1078,2026-02-25,India,South,35-44,Organic Search,Tablet,New
+C1567,2026-02-25,India,South,25-34,Google Ads,Tablet,New
+C1326,2026-02-25,India,West,25-34,LinkedIn,Desktop,New
+C1412,2026-02-25,UK,International,18-24,Organic Search,Desktop,New
+C1032,2026-02-25,UAE,International,45-54,Google Ads,Mobile,New
+C1486,2026-02-26,USA,International,35-44,Google Ads,Mobile,New
+C1626,2026-02-26,India,South,25-34,Referral,Mobile,New
+C1148,2026-02-26,India,West,18-24,Instagram,Mobile,New
+C1566,2026-02-27,USA,International,35-44,Organic Search,Mobile,New
+C1327,2026-02-27,India,South,25-34,Referral,Mobile,New
+C1854,2026-02-27,India,South,25-34,Google Ads,Mobile,New
+C1719,2026-02-27,India,North,18-24,Instagram,Mobile,New
+C1510,2026-02-27,India,West,25-34,LinkedIn,Mobile,New
+C1637,2026-02-27,India,South,35-44,LinkedIn,Desktop,New
+C1593,2026-02-28,India,West,35-44,Organic Search,Desktop,New
+C1384,2026-02-28,India,South,35-44,Referral,Desktop,New
+C1097,2026-02-28,UAE,International,25-34,Instagram,Desktop,New
+C1832,2026-02-28,India,East,25-34,Referral,Desktop,New
+C1189,2026-02-28,UAE,International,25-34,Organic Search,Mobile,New
+C1119,2026-03-01,India,North,18-24,Organic Search,Desktop,New
+C1989,2026-03-01,UK,International,25-34,Google Ads,Mobile,New
+C1315,2026-03-01,India,South,45-54,Referral,Mobile,New
+C1857,2026-03-01,India,West,25-34,Referral,Tablet,New
+C1831,2026-03-01,UAE,International,25-34,Organic Search,Desktop,New
+C1925,2026-03-02,India,South,35-44,Organic Search,Desktop,New
+C1568,2026-03-02,India,North,35-44,Organic Search,Mobile,New
+C1483,2026-03-02,UAE,International,25-34,Organic Search,Mobile,New
+C1508,2026-03-02,India,West,35-44,Organic Search,Tablet,New
+C1617,2026-03-02,India,West,18-24,Referral,Mobile,New
+C1919,2026-03-03,UK,International,25-34,Referral,Desktop,New
+C1696,2026-03-03,India,South,18-24,Organic Search,Mobile,New
+C1933,2026-03-04,India,North,25-34,Google Ads,Mobile,New
+C1346,2026-03-04,UK,International,18-24,Google Ads,Mobile,New
+C1211,2026-03-05,USA,International,45-54,Organic Search,Mobile,New
+C1380,2026-03-05,India,East,35-44,Instagram,Mobile,New
+C1206,2026-03-06,India,West,18-24,Referral,Mobile,New
+C1209,2026-03-06,India,West,35-44,Referral,Desktop,New
+C1618,2026-03-06,Singapore,International,18-24,LinkedIn,Mobile,New
+C1292,2026-03-06,India,North,35-44,Referral,Desktop,New
+C1779,2026-03-07,UK,International,35-44,Google Ads,Mobile,New
+C1744,2026-03-07,India,South,25-34,Instagram,Mobile,New
+C1509,2026-03-07,UAE,International,25-34,Google Ads,Mobile,New
+C1890,2026-03-07,India,South,35-44,Referral,Mobile,New
+C1505,2026-03-08,India,West,18-24,Google Ads,Mobile,New
+C1216,2026-03-08,India,North,25-34,LinkedIn,Desktop,New
+C1143,2026-03-09,India,South,35-44,Instagram,Mobile,New
+C1111,2026-03-09,India,North,25-34,Organic Search,Mobile,New
+C1039,2026-03-09,India,South,35-44,Google Ads,Mobile,New
+C1281,2026-03-09,India,South,25-34,Instagram,Mobile,New
+C1413,2026-03-09,UK,International,18-24,Google Ads,Mobile,New
+C1950,2026-03-09,India,East,55+,Google Ads,Mobile,New
+C1814,2026-03-10,India,South,25-34,Instagram,Desktop,New
+C1314,2026-03-10,India,North,45-54,Instagram,Mobile,New
+C1399,2026-03-10,India,West,45-54,Instagram,Mobile,New
+C1573,2026-03-10,India,South,45-54,Referral,Mobile,New
+C1152,2026-03-10,UK,International,35-44,LinkedIn,Desktop,New
+C1450,2026-03-11,India,North,25-34,Referral,Mobile,New
+C1299,2026-03-11,UAE,International,25-34,Google Ads,Desktop,New
+C1534,2026-03-11,UK,International,35-44,Organic Search,Desktop,New
+C1481,2026-03-11,USA,International,25-34,Instagram,Mobile,New
+C1855,2026-03-11,UK,International,35-44,Google Ads,Desktop,New
+C1841,2026-03-12,India,South,25-34,LinkedIn,Mobile,New
+C1660,2026-03-12,UAE,International,35-44,Instagram,Desktop,New
+C1096,2026-03-12,India,South,25-34,Google Ads,Tablet,New
+C1495,2026-03-12,USA,International,35-44,Organic Search,Mobile,New
+C1342,2026-03-12,Singapore,International,55+,Referral,Mobile,New
+C1154,2026-03-13,India,North,45-54,Referral,Desktop,New
+C1271,2026-03-13,India,West,25-34,Instagram,Tablet,New
+C1796,2026-03-13,India,South,18-24,Organic Search,Desktop,New
+C1419,2026-03-14,India,North,35-44,Instagram,Mobile,New
+C1263,2026-03-14,India,West,25-34,Referral,Mobile,New
+C1971,2026-03-14,USA,International,35-44,Instagram,Mobile,New
+C1638,2026-03-14,India,West,25-34,Instagram,Desktop,New
+C1353,2026-03-14,UK,International,25-34,Instagram,Mobile,New
+C1802,2026-03-15,India,East,25-34,Google Ads,Desktop,New
+C1442,2026-03-15,UK,International,25-34,LinkedIn,Desktop,New
+C1190,2026-03-15,India,South,18-24,Organic Search,Mobile,New
+C1136,2026-03-15,India,West,25-34,LinkedIn,Desktop,New
+C1307,2026-03-15,India,North,25-34,Organic Search,Desktop,New
+C1928,2026-03-15,India,North,18-24,Organic Search,Desktop,New
+C1952,2026-03-16,India,South,35-44,Instagram,Mobile,New
+C1226,2026-03-16,India,North,18-24,Google Ads,Mobile,New
+C1526,2026-03-17,India,South,18-24,Organic Search,Mobile,New
+C1239,2026-03-17,India,South,35-44,LinkedIn,Desktop,New
+C1333,2026-03-17,India,East,18-24,Instagram,Mobile,New
+C1400,2026-03-17,India,East,35-44,Referral,Desktop,New
+C1088,2026-03-17,India,East,25-34,Referral,Mobile,New
+C1799,2026-03-18,UAE,International,35-44,Instagram,Desktop,New
+C1749,2026-03-18,UK,International,25-34,Google Ads,Mobile,New
+C1988,2026-03-18,India,West,45-54,Referral,Desktop,New
+C1748,2026-03-18,India,South,55+,Google Ads,Desktop,New
+C1447,2026-03-18,UAE,International,25-34,LinkedIn,Mobile,New
+C1368,2026-03-18,Singapore,International,35-44,Referral,Tablet,New
+C1309,2026-03-18,India,East,35-44,LinkedIn,Mobile,New
+C1338,2026-03-19,USA,International,35-44,Google Ads,Desktop,New
+C1403,2026-03-19,India,North,45-54,Organic Search,Tablet,New
+C1595,2026-03-19,India,North,25-34,Google Ads,Desktop,New
+C1525,2026-03-19,India,South,55+,Referral,Desktop,New
+C1321,2026-03-19,India,South,18-24,Organic Search,Mobile,New
+C1554,2026-03-19,India,West,25-34,Google Ads,Mobile,New
+C1968,2026-03-19,India,South,55+,LinkedIn,Tablet,New
+C1167,2026-03-20,Singapore,International,18-24,Referral,Desktop,New
+C1607,2026-03-20,India,South,35-44,Google Ads,Desktop,New
+C1646,2026-03-21,India,West,25-34,Referral,Mobile,New
+C1632,2026-03-21,India,North,55+,Referral,Mobile,New
+C1066,2026-03-21,India,South,18-24,LinkedIn,Tablet,New
+C1294,2026-03-22,India,East,35-44,Referral,Desktop,New
+C1077,2026-03-22,UK,International,45-54,Google Ads,Desktop,New
+C1254,2026-03-22,India,North,18-24,Referral,Mobile,New
+C1371,2026-03-23,UAE,International,25-34,Google Ads,Desktop,New
+C1169,2026-03-23,India,South,18-24,Instagram,Mobile,New
+C1738,2026-03-23,India,South,25-34,LinkedIn,Desktop,New
+C1487,2026-03-23,India,West,25-34,Google Ads,Desktop,New
+C1199,2026-03-24,India,West,35-44,Referral,Desktop,New
+C1627,2026-03-24,India,West,45-54,Organic Search,Mobile,New
+C1197,2026-03-25,UAE,International,18-24,Google Ads,Desktop,New
+C1991,2026-03-25,India,North,18-24,Instagram,Desktop,New
+C1268,2026-03-26,India,South,45-54,Instagram,Mobile,New
+C1139,2026-03-26,UAE,International,25-34,Google Ads,Tablet,New
+C1979,2026-03-27,India,West,35-44,Referral,Desktop,New
+C1044,2026-03-28,USA,International,18-24,Organic Search,Mobile,New
+C1521,2026-03-28,UK,International,18-24,Referral,Desktop,New
+C1998,2026-03-29,India,South,25-34,Google Ads,Desktop,New
+C1194,2026-03-29,India,South,55+,LinkedIn,Mobile,New
+C1765,2026-03-29,India,North,18-24,Organic Search,Mobile,New
+C1746,2026-03-30,India,West,25-34,Instagram,Desktop,New
+C1301,2026-03-30,UAE,International,45-54,LinkedIn,Mobile,New
+C1053,2026-03-30,India,South,25-34,LinkedIn,Mobile,New
+C1063,2026-03-31,UK,International,25-34,Referral,Mobile,New
+C1393,2026-03-31,India,South,25-34,Referral,Desktop,New
+C1201,2026-03-31,India,East,18-24,Google Ads,Desktop,New
+C1630,2026-03-31,USA,International,18-24,LinkedIn,Desktop,New
+C1628,2026-03-31,India,West,25-34,Referral,Desktop,New
+C1498,2026-04-01,India,North,45-54,Google Ads,Mobile,New
+C1022,2026-04-01,India,West,45-54,Google Ads,Mobile,New
+C1332,2026-04-01,India,South,45-54,LinkedIn,Desktop,New
+C1576,2026-04-01,India,North,45-54,Referral,Mobile,New
+C1909,2026-04-01,UK,International,25-34,Referral,Mobile,New
+C1068,2026-04-01,India,South,35-44,Google Ads,Tablet,New
+C1374,2026-04-01,India,North,18-24,Organic Search,Desktop,New
+C1913,2026-04-02,UK,International,35-44,Google Ads,Mobile,New
+C1770,2026-04-02,India,West,18-24,Referral,Mobile,New
+C1188,2026-04-03,USA,International,45-54,Instagram,Mobile,New
+C1379,2026-04-03,India,South,25-34,Google Ads,Desktop,New
+C1634,2026-04-03,UAE,International,25-34,Google Ads,Mobile,New
+C1614,2026-04-04,USA,International,25-34,Referral,Mobile,New
+C1758,2026-04-04,Singapore,International,18-24,Instagram,Mobile,New
+C1809,2026-04-05,India,East,25-34,Instagram,Desktop,New
+C1094,2026-04-05,India,West,45-54,LinkedIn,Desktop,New
+C1552,2026-04-06,India,West,25-34,Google Ads,Mobile,New
+C1440,2026-04-07,India,West,45-54,LinkedIn,Mobile,New
+C1957,2026-04-08,India,South,25-34,Instagram,Mobile,New
+C1027,2026-04-08,USA,International,25-34,Instagram,Desktop,New
+C1687,2026-04-09,India,West,18-24,Instagram,Mobile,New
+C1942,2026-04-09,India,North,35-44,LinkedIn,Desktop,New
+C1164,2026-04-09,India,South,25-34,LinkedIn,Tablet,New
+C1585,2026-04-09,USA,International,25-34,Google Ads,Mobile,New
+C1962,2026-04-10,India,South,25-34,LinkedIn,Mobile,New
+C1163,2026-04-10,India,South,35-44,Instagram,Desktop,New
+C1065,2026-04-10,India,West,35-44,Instagram,Mobile,New
+C1373,2026-04-10,USA,International,25-34,Referral,Desktop,New
+C1144,2026-04-10,India,South,45-54,LinkedIn,Mobile,New
+C1907,2026-04-11,USA,International,18-24,Organic Search,Desktop,New
+C1960,2026-04-11,India,South,25-34,Instagram,Mobile,New
+C1496,2026-04-11,India,West,25-34,LinkedIn,Desktop,New
+C1248,2026-04-12,India,South,55+,Google Ads,Mobile,New
+C1425,2026-04-12,India,North,45-54,Google Ads,Mobile,New
+C1732,2026-04-12,India,West,18-24,Google Ads,Mobile,New
+C1464,2026-04-12,India,North,25-34,Google Ads,Desktop,New
+C1929,2026-04-12,UAE,International,25-34,Referral,Mobile,New
+C1572,2026-04-12,India,South,18-24,Google Ads,Mobile,New
+C1972,2026-04-12,India,West,35-44,LinkedIn,Desktop,New
+C1275,2026-04-12,India,South,25-34,Instagram,Desktop,New
+C1624,2026-04-12,India,South,25-34,Instagram,Mobile,New
+C1165,2026-04-12,India,East,25-34,Instagram,Mobile,New
+C1777,2026-04-13,India,North,25-34,Google Ads,Desktop,New
+C1954,2026-04-14,USA,International,35-44,Google Ads,Desktop,New
+C1500,2026-04-14,India,South,45-54,Google Ads,Desktop,New
+C1547,2026-04-15,India,South,25-34,Instagram,Desktop,New
+C1795,2026-04-15,India,East,25-34,Instagram,Mobile,New
+C1238,2026-04-15,India,South,35-44,LinkedIn,Mobile,New
+C1473,2026-04-15,India,West,35-44,Instagram,Mobile,New
+C1994,2026-04-15,Singapore,International,35-44,Google Ads,Mobile,New
+C1155,2026-04-16,UK,International,45-54,LinkedIn,Desktop,New
+C1633,2026-04-16,India,North,35-44,LinkedIn,Mobile,New
+C1091,2026-04-16,USA,International,35-44,Google Ads,Mobile,New
+C1005,2026-04-16,India,East,25-34,Google Ads,Desktop,New
+C1435,2026-04-16,UAE,International,25-34,Referral,Mobile,New
+C1354,2026-04-16,UK,International,55+,Instagram,Tablet,New
+C1621,2026-04-16,India,South,18-24,Google Ads,Tablet,New
+C1407,2026-04-16,India,West,55+,Instagram,Mobile,New
+C1140,2026-04-17,UK,International,35-44,Google Ads,Mobile,New
+C1121,2026-04-17,UAE,International,25-34,LinkedIn,Desktop,New
+C1298,2026-04-17,India,East,55+,LinkedIn,Mobile,New
+C1082,2026-04-17,India,North,45-54,Referral,Mobile,New
+C1756,2026-04-17,UK,International,55+,Organic Search,Desktop,New
+C1004,2026-04-17,India,North,18-24,LinkedIn,Mobile,New
+C1800,2026-04-18,India,South,25-34,Google Ads,Desktop,New
+C1285,2026-04-18,USA,International,25-34,Organic Search,Mobile,New
+C1030,2026-04-18,India,East,25-34,Referral,Mobile,New
+C1935,2026-04-18,India,South,18-24,Instagram,Mobile,New
+C1186,2026-04-19,India,West,18-24,Instagram,Desktop,New
+C1219,2026-04-19,India,West,55+,Google Ads,Mobile,New
+C1923,2026-04-19,India,West,35-44,Google Ads,Tablet,New
+C1689,2026-04-19,India,West,18-24,Organic Search,Desktop,New
+C1869,2026-04-19,India,West,25-34,Referral,Mobile,New
+C1267,2026-04-19,India,North,25-34,Referral,Desktop,New
+C1047,2026-04-19,India,South,25-34,Instagram,Desktop,New
+C1883,2026-04-20,India,South,45-54,Instagram,Mobile,New
+C1031,2026-04-20,India,South,25-34,Referral,Mobile,New
+C1214,2026-04-20,UK,International,25-34,LinkedIn,Desktop,New
+C1020,2026-04-20,Singapore,International,45-54,Referral,Mobile,New
+C1506,2026-04-21,India,South,25-34,Google Ads,Mobile,New
+C1871,2026-04-21,India,North,45-54,LinkedIn,Mobile,New
+C1792,2026-04-21,India,West,18-24,Instagram,Mobile,New
+C1833,2026-04-21,India,South,18-24,Organic Search,Desktop,New
+C1537,2026-04-21,India,East,45-54,Referral,Mobile,New
+C1222,2026-04-21,India,South,25-34,Instagram,Mobile,New
+C1798,2026-04-22,India,North,35-44,Organic Search,Mobile,New
+C1916,2026-04-22,Singapore,International,25-34,Organic Search,Mobile,New
+C1114,2026-04-22,USA,International,25-34,Google Ads,Mobile,New
+C1205,2026-04-22,India,East,25-34,Google Ads,Desktop,New
+C1335,2026-04-22,UAE,International,45-54,Google Ads,Desktop,New
+C1647,2026-04-22,UAE,International,18-24,Instagram,Mobile,New
+C1905,2026-04-22,India,South,25-34,LinkedIn,Desktop,New
+C1073,2026-04-23,India,South,18-24,Google Ads,Mobile,New
+C1176,2026-04-23,India,North,25-34,Google Ads,Mobile,New
+C1485,2026-04-23,India,East,35-44,LinkedIn,Mobile,New
+C1612,2026-04-23,India,East,18-24,Google Ads,Desktop,New
+C1939,2026-04-23,USA,International,45-54,LinkedIn,Mobile,New
+C1231,2026-04-23,India,South,18-24,Instagram,Mobile,New
+C1710,2026-04-24,India,West,18-24,Referral,Mobile,New
+C1054,2026-04-24,UK,International,25-34,Instagram,Desktop,New
+C1277,2026-04-24,India,North,25-34,Organic Search,Mobile,New
+C1474,2026-04-24,UK,International,45-54,Google Ads,Desktop,New
+C1124,2026-04-25,India,East,18-24,Referral,Tablet,New
+C1109,2026-04-25,UAE,International,35-44,Instagram,Desktop,New
+C1367,2026-04-25,UK,International,18-24,LinkedIn,Desktop,New
+C1070,2026-04-25,India,South,25-34,Google Ads,Mobile,New
+C1709,2026-04-26,India,South,45-54,Referral,Mobile,New
+C1974,2026-04-26,India,West,18-24,Google Ads,Mobile,New
+C1944,2026-04-26,India,North,45-54,LinkedIn,Mobile,New
+C1076,2026-04-26,India,West,35-44,Organic Search,Desktop,New
+C1973,2026-04-26,India,South,35-44,Google Ads,Desktop,New
+C1290,2026-04-26,India,North,18-24,Referral,Desktop,New
+C1519,2026-04-26,India,East,25-34,Referral,Mobile,New
+C1785,2026-04-27,USA,International,35-44,Google Ads,Mobile,New
+C1768,2026-04-27,USA,International,35-44,Instagram,Mobile,New
+C1622,2026-04-27,India,South,18-24,Instagram,Mobile,New
+C1644,2026-04-27,Singapore,International,35-44,Referral,Mobile,New
+C1276,2026-04-28,UK,International,25-34,Instagram,Tablet,New
+C1729,2026-04-29,USA,International,18-24,Organic Search,Mobile,New
+C1282,2026-04-29,UK,International,25-34,LinkedIn,Mobile,New
+C1444,2026-04-29,India,South,25-34,Referral,Mobile,New
+C1651,2026-04-29,India,South,25-34,LinkedIn,Mobile,New
+C1235,2026-04-30,India,South,35-44,Organic Search,Mobile,New
+C1718,2026-04-30,India,South,35-44,LinkedIn,Mobile,New
+C1284,2026-04-30,India,North,18-24,Referral,Mobile,New
+C1563,2026-04-30,India,South,35-44,Instagram,Mobile,New
+C1252,2026-05-01,India,South,25-34,Organic Search,Mobile,New
+C1185,2026-05-01,India,South,35-44,Organic Search,Mobile,New
+C1183,2026-05-01,India,East,18-24,Instagram,Mobile,New
+C1203,2026-05-01,India,North,55+,Organic Search,Mobile,New
+C1055,2026-05-01,India,West,35-44,Referral,Mobile,New
+C1405,2026-05-02,USA,International,25-34,Organic Search,Mobile,New
+C1406,2026-05-02,India,South,45-54,Organic Search,Mobile,New
+C1453,2026-05-02,India,West,45-54,Referral,Tablet,New
+C1180,2026-05-02,India,South,25-34,Organic Search,Mobile,New
+C1021,2026-05-02,UK,International,25-34,LinkedIn,Mobile,New
+C1556,2026-05-03,India,North,25-34,Instagram,Desktop,New
+C1115,2026-05-03,India,South,25-34,Google Ads,Mobile,New
+C1667,2026-05-03,Singapore,International,25-34,Google Ads,Mobile,New
+C1629,2026-05-03,India,West,35-44,LinkedIn,Mobile,New
+C1876,2026-05-03,India,South,35-44,Organic Search,Mobile,New
+C1159,2026-05-03,India,South,45-54,Google Ads,Mobile,New
+C1897,2026-05-04,India,South,45-54,Google Ads,Mobile,New
+C1940,2026-05-04,USA,International,18-24,Instagram,Mobile,New
+C1420,2026-05-04,India,South,25-34,LinkedIn,Desktop,New
+C1445,2026-05-04,India,North,25-34,Google Ads,Desktop,New
+C1608,2026-05-05,India,North,55+,Google Ads,Mobile,New
+C2000,2026-05-05,India,North,25-34,LinkedIn,Mobile,New
+C1017,2026-05-05,India,South,18-24,Google Ads,Mobile,New
+C1717,2026-05-06,India,South,25-34,Referral,Mobile,New
+C1549,2026-05-06,UK,International,45-54,Google Ads,Mobile,New
+C1344,2026-05-06,India,South,35-44,Google Ads,Desktop,New
+C1803,2026-05-06,UAE,International,25-34,Google Ads,Mobile,New
+C1701,2026-05-07,India,East,35-44,LinkedIn,Mobile,New
+C1449,2026-05-07,UK,International,35-44,Google Ads,Mobile,New
+C1893,2026-05-07,India,South,25-34,Organic Search,Mobile,New
+C1366,2026-05-07,UK,International,25-34,LinkedIn,Mobile,New
+C1296,2026-05-07,India,West,18-24,Google Ads,Mobile,New
+C1712,2026-05-07,Singapore,International,25-34,Instagram,Desktop,New
+C1679,2026-05-08,India,West,25-34,Google Ads,Mobile,New
+C1011,2026-05-08,India,West,25-34,Referral,Desktop,New
+C1578,2026-05-08,India,South,18-24,Organic Search,Desktop,New
+C1997,2026-05-08,UK,International,25-34,Instagram,Mobile,New
+C1995,2026-05-09,India,South,45-54,Google Ads,Mobile,New
+C1488,2026-05-09,India,South,35-44,Referral,Tablet,New
+C1747,2026-05-10,India,West,18-24,Google Ads,Mobile,New
+C1351,2026-05-10,India,South,25-34,Google Ads,Mobile,New
+C1507,2026-05-10,USA,International,45-54,Instagram,Desktop,New
+C1656,2026-05-10,India,East,35-44,Google Ads,Mobile,New
+C1561,2026-05-11,USA,International,18-24,Referral,Mobile,New
+C1606,2026-05-11,UAE,International,35-44,Instagram,Desktop,New
+C1648,2026-05-11,Singapore,International,35-44,Referral,Desktop,New
+C1931,2026-05-11,USA,International,25-34,Instagram,Mobile,New
+C1305,2026-05-12,India,East,25-34,Referral,Mobile,New
+C1289,2026-05-12,Singapore,International,25-34,Referral,Desktop,New
+C1927,2026-05-12,India,North,25-34,Instagram,Mobile,New
+C1877,2026-05-12,India,South,25-34,Google Ads,Mobile,New
+C1539,2026-05-12,India,West,25-34,Organic Search,Desktop,New
+C1917,2026-05-12,India,North,45-54,LinkedIn,Desktop,New
+C1789,2026-05-13,India,East,25-34,Instagram,Mobile,New
+C1295,2026-05-13,India,South,35-44,Referral,Mobile,New
+C1983,2026-05-13,India,North,18-24,LinkedIn,Mobile,New
+C1229,2026-05-13,India,South,25-34,Instagram,Mobile,New
+C1029,2026-05-13,UAE,International,25-34,Referral,Mobile,New
+C1807,2026-05-13,India,South,18-24,Google Ads,Desktop,New
+C1331,2026-05-13,India,South,35-44,Instagram,Desktop,New
+C1057,2026-05-13,India,North,25-34,Instagram,Desktop,New
+C1879,2026-05-14,India,West,55+,Referral,Mobile,New
+C1992,2026-05-14,Singapore,International,18-24,Organic Search,Mobile,New
+C1456,2026-05-15,UK,International,35-44,Google Ads,Mobile,New
+C1132,2026-05-15,Singapore,International,25-34,LinkedIn,Mobile,New
+C1330,2026-05-15,India,East,25-34,Google Ads,Desktop,New
+C1655,2026-05-15,India,South,18-24,Referral,Desktop,New
+C1308,2026-05-15,India,South,18-24,Instagram,Mobile,New
+C1034,2026-05-15,India,South,35-44,Referral,Desktop,New
+C1755,2026-05-15,India,South,35-44,Google Ads,Desktop,New
+C1762,2026-05-15,India,West,25-34,Google Ads,Mobile,New
+C1113,2026-05-16,USA,International,25-34,Google Ads,Mobile,New
+C1134,2026-05-16,India,East,25-34,Instagram,Mobile,New
+C1158,2026-05-16,India,East,18-24,Google Ads,Mobile,New
+C1980,2026-05-18,India,North,35-44,Organic Search,Desktop,New
+C1437,2026-05-18,USA,International,25-34,Google Ads,Mobile,New
+C1126,2026-05-18,India,South,25-34,Google Ads,Desktop,New
+C1706,2026-05-18,India,East,35-44,Google Ads,Desktop,New
+C1079,2026-05-18,UK,International,35-44,LinkedIn,Mobile,New
+C1131,2026-05-18,USA,International,18-24,Referral,Mobile,New
+C1570,2026-05-19,India,South,18-24,Google Ads,Tablet,New
+C1116,2026-05-19,UAE,International,25-34,LinkedIn,Tablet,New
+C1288,2026-05-19,India,South,25-34,Instagram,Mobile,New
+C1978,2026-05-20,USA,International,55+,Organic Search,Desktop,New
+C1708,2026-05-20,India,East,25-34,Google Ads,Mobile,New
+C1129,2026-05-20,India,South,18-24,Instagram,Mobile,New
+C1922,2026-05-20,India,East,25-34,Referral,Mobile,New
+C1930,2026-05-21,India,East,25-34,Organic Search,Mobile,New
+C1228,2026-05-21,India,North,18-24,Organic Search,Mobile,New
+C1597,2026-05-21,India,South,25-34,Referral,Desktop,New
+C1535,2026-05-21,India,West,18-24,Google Ads,Mobile,New
+C1424,2026-05-22,India,South,25-34,Instagram,Mobile,New
+C1677,2026-05-22,India,West,18-24,Instagram,Desktop,New
+C1242,2026-05-22,India,South,35-44,Google Ads,Mobile,New
+C1266,2026-05-22,India,North,25-34,Google Ads,Mobile,New
+C1966,2026-05-23,India,East,45-54,Instagram,Mobile,New
+C1260,2026-05-23,India,West,35-44,Google Ads,Desktop,New
+C1786,2026-05-23,USA,International,35-44,Instagram,Desktop,New
+C1985,2026-05-23,India,North,25-34,Organic Search,Mobile,New
+C1698,2026-05-24,India,South,18-24,Google Ads,Mobile,New
+C1981,2026-05-24,India,South,55+,Instagram,Mobile,New
+C1915,2026-05-24,India,South,35-44,Referral,Mobile,New
+C1270,2026-05-24,India,South,18-24,Google Ads,Mobile,New
+C1548,2026-05-24,UAE,International,18-24,Google Ads,Mobile,New
+C1468,2026-05-25,India,West,45-54,Google Ads,Desktop,New
+C1520,2026-05-25,India,South,25-34,Organic Search,Desktop,New
+C1688,2026-05-25,USA,International,18-24,Referral,Mobile,New
+C1665,2026-05-26,India,East,25-34,Instagram,Desktop,New
+C1394,2026-05-26,India,North,25-34,Instagram,Mobile,New
+C1455,2026-05-26,USA,International,35-44,Instagram,Mobile,New
+C1531,2026-05-26,India,East,25-34,Instagram,Desktop,New
+C1720,2026-05-26,India,South,25-34,Organic Search,Mobile,New
+C1967,2026-05-27,India,West,25-34,Google Ads,Mobile,New
+C1137,2026-05-27,India,South,25-34,Google Ads,Tablet,New
+C1625,2026-05-27,India,North,25-34,Google Ads,Mobile,New
+C1494,2026-05-27,India,South,25-34,Instagram,Mobile,New
+C1850,2026-05-28,India,North,35-44,Google Ads,Mobile,New
+C1490,2026-05-28,Singapore,International,18-24,Instagram,Desktop,New
+C1193,2026-05-28,India,North,35-44,Referral,Desktop,New
+C1269,2026-05-29,India,South,35-44,Referral,Mobile,New
+C1896,2026-05-29,India,South,25-34,Google Ads,Tablet,New
+C1956,2026-05-29,India,West,45-54,Instagram,Desktop,New
+C1767,2026-05-29,India,South,45-54,Instagram,Desktop,New
+C1987,2026-05-30,USA,International,25-34,Organic Search,Mobile,New
+C1672,2026-05-30,UAE,International,25-34,Organic Search,Desktop,New
+C1953,2026-05-30,UK,International,35-44,Google Ads,Desktop,New
+C1900,2026-05-30,India,South,45-54,Referral,Mobile,New
+C1702,2026-05-30,India,North,55+,Organic Search,Desktop,New
+C1323,2026-05-30,India,North,45-54,Referral,Mobile,New
+C1601,2026-05-30,India,East,55+,Google Ads,Tablet,New
+C1675,2026-06-01,India,West,25-34,Google Ads,Mobile,New
+C1825,2026-06-01,India,West,18-24,Instagram,Mobile,New
+C1343,2026-06-01,India,East,25-34,Referral,Mobile,New
+C1240,2026-06-02,India,West,25-34,Organic Search,Desktop,New
+C1996,2026-06-02,India,East,18-24,Google Ads,Desktop,New
+C1245,2026-06-02,India,East,35-44,Instagram,Mobile,New
+C1599,2026-06-02,UK,International,18-24,Instagram,Mobile,New
+C1085,2026-06-03,UK,International,25-34,LinkedIn,Desktop,New
+C1192,2026-06-03,UK,International,18-24,Google Ads,Desktop,New
+C1040,2026-06-03,Singapore,International,18-24,LinkedIn,Desktop,New
+C1880,2026-06-03,India,West,35-44,Instagram,Mobile,New
+C1658,2026-06-03,India,East,25-34,Instagram,Mobile,New
+C1920,2026-06-04,USA,International,35-44,Referral,Desktop,New
+C1673,2026-06-04,India,North,18-24,Instagram,Mobile,New
+C1341,2026-06-04,India,North,18-24,Google Ads,Mobile,New
+C1958,2026-06-04,India,West,18-24,Google Ads,Desktop,New
+C1743,2026-06-04,India,South,25-34,Google Ads,Mobile,New
+C1458,2026-06-04,India,South,55+,Instagram,Desktop,New
+C1099,2026-06-04,USA,International,35-44,Referral,Mobile,New
+C1782,2026-06-04,India,North,25-34,Google Ads,Desktop,New
+C1130,2026-06-04,Singapore,International,25-34,Referral,Desktop,New
+C1475,2026-06-04,India,North,18-24,Google Ads,Mobile,New
+C1616,2026-06-05,India,South,25-34,Organic Search,Mobile,New
+C1600,2026-06-06,India,South,35-44,Google Ads,Mobile,New
+C1026,2026-06-06,India,South,45-54,Instagram,Tablet,New
+C1569,2026-06-06,India,West,45-54,Instagram,Mobile,New
+C1984,2026-06-07,India,East,45-54,LinkedIn,Mobile,New
+C1824,2026-06-07,Singapore,International,45-54,Google Ads,Mobile,New
+C1934,2026-06-07,India,North,25-34,LinkedIn,Mobile,New
+C1244,2026-06-07,India,East,25-34,Instagram,Desktop,New
+C1771,2026-06-08,USA,International,25-34,Google Ads,Mobile,New
+C1502,2026-06-08,India,South,45-54,Referral,Mobile,New
+C1986,2026-06-08,India,South,18-24,Referral,Mobile,New
+C1652,2026-06-08,UK,International,25-34,Organic Search,Mobile,New
+C1123,2026-06-09,USA,International,25-34,Google Ads,Desktop,New
+C1842,2026-06-09,Singapore,International,55+,Google Ads,Desktop,New
+C1003,2026-06-09,USA,International,35-44,Instagram,Mobile,New
+C1730,2026-06-09,India,West,18-24,Instagram,Mobile,New
+C1156,2026-06-10,India,South,18-24,Referral,Mobile,New
+C1255,2026-06-10,India,South,25-34,Referral,Mobile,New
+C1372,2026-06-10,India,East,35-44,Organic Search,Mobile,New
+C1316,2026-06-10,UK,International,25-34,Referral,Desktop,New
+C1237,2026-06-11,India,South,35-44,Referral,Mobile,New
+C1819,2026-06-11,UAE,International,45-54,Google Ads,Mobile,New
+C1311,2026-06-11,India,East,35-44,Referral,Mobile,New
+C1446,2026-06-11,India,North,35-44,Referral,Mobile,New
+C1162,2026-06-11,UK,International,25-34,Instagram,Desktop,New
+C1479,2026-06-11,India,East,25-34,LinkedIn,Mobile,New
+C1108,2026-06-11,India,West,45-54,Organic Search,Mobile,New
+C1822,2026-06-11,India,West,25-34,LinkedIn,Mobile,New
+C1859,2026-06-12,India,East,18-24,Referral,Mobile,New
+C1122,2026-06-12,India,East,25-34,Instagram,Mobile,New
+C1080,2026-06-12,India,South,35-44,Referral,Desktop,New
+C1736,2026-06-13,India,East,25-34,Google Ads,Desktop,New
+C1312,2026-06-13,India,South,25-34,Referral,Mobile,New
+C1641,2026-06-13,India,South,35-44,Instagram,Desktop,New
+C1283,2026-06-13,India,North,18-24,Instagram,Desktop,New
+C1257,2026-06-14,India,East,25-34,Referral,Mobile,New
+C1049,2026-06-14,UAE,International,18-24,LinkedIn,Desktop,New
+C1416,2026-06-14,USA,International,35-44,Google Ads,Mobile,New
+C1827,2026-06-15,India,South,25-34,Referral,Mobile,New
+C1060,2026-06-15,India,North,25-34,Google Ads,Mobile,New
+C1098,2026-06-15,India,West,55+,Instagram,Mobile,New
+C1550,2026-06-15,India,South,18-24,Organic Search,Desktop,New
+C1711,2026-06-15,UAE,International,55+,LinkedIn,Desktop,New
+C1788,2026-06-16,India,East,35-44,Google Ads,Desktop,New
+C1191,2026-06-16,India,South,18-24,LinkedIn,Mobile,New
+C1075,2026-06-16,UK,International,25-34,Referral,Desktop,New
+C1615,2026-06-16,USA,International,35-44,LinkedIn,Desktop,New
+C1636,2026-06-16,India,North,35-44,Organic Search,Desktop,New
+C1813,2026-06-16,India,West,35-44,Google Ads,Mobile,New
+C1941,2026-06-17,India,East,18-24,LinkedIn,Mobile,New
+C1587,2026-06-17,UAE,International,18-24,Organic Search,Desktop,New
+C1666,2026-06-18,UK,International,35-44,Referral,Mobile,New
+C1422,2026-06-18,UK,International,25-34,LinkedIn,Mobile,New
+C1184,2026-06-19,India,South,45-54,Google Ads,Desktop,New
+C1866,2026-06-19,India,South,25-34,Instagram,Desktop,New
+C1175,2026-06-19,India,North,25-34,Referral,Desktop,New
+C1008,2026-06-19,Singapore,International,18-24,Referral,Mobile,New
+C1875,2026-06-19,USA,International,25-34,Referral,Mobile,New
+C1043,2026-06-20,Singapore,International,45-54,Google Ads,Mobile,New
+C1982,2026-06-20,India,East,35-44,Referral,Mobile,New
+C1204,2026-06-20,UK,International,25-34,Google Ads,Mobile,New
+C1932,2026-06-20,India,West,25-34,Organic Search,Mobile,New
+C1086,2026-06-20,India,West,45-54,Instagram,Mobile,New
+C1223,2026-06-21,India,West,18-24,Google Ads,Desktop,New
+C1110,2026-06-21,India,West,25-34,Google Ads,Tablet,New
+C1906,2026-06-22,India,South,25-34,Referral,Desktop,New
+C1892,2026-06-22,Singapore,International,35-44,LinkedIn,Tablet,New
+C1541,2026-06-22,India,South,25-34,LinkedIn,Mobile,New
+C1430,2026-06-23,UAE,International,25-34,Instagram,Desktop,New
+C1015,2026-06-24,India,South,25-34,Google Ads,Mobile,New
+C1395,2026-06-24,UAE,International,18-24,Instagram,Desktop,New
+C1212,2026-06-24,India,South,35-44,Organic Search,Mobile,New
+C1774,2026-06-24,India,South,25-34,Instagram,Mobile,New
+C1177,2026-06-24,UK,International,25-34,Instagram,Mobile,New
+C1236,2026-06-24,India,North,35-44,Organic Search,Mobile,New
+C1727,2026-06-25,India,South,35-44,Instagram,Mobile,New
+C1174,2026-06-25,UAE,International,25-34,Referral,Mobile,New
+C1793,2026-06-25,India,South,25-34,Google Ads,Mobile,New
+C1697,2026-06-25,India,South,18-24,Google Ads,Tablet,New
+C1461,2026-06-25,India,South,35-44,Google Ads,Mobile,New
+C1681,2026-06-25,UAE,International,25-34,Google Ads,Desktop,New
+C1225,2026-06-25,India,South,25-34,Referral,Mobile,New
+C1318,2026-06-26,India,West,25-34,Organic Search,Desktop,New
+C1676,2026-06-26,UAE,International,45-54,LinkedIn,Mobile,New
+C1713,2026-06-26,India,East,35-44,Referral,Mobile,New
+C1317,2026-06-27,UK,International,35-44,Google Ads,Mobile,New
+C1731,2026-06-27,India,North,35-44,Organic Search,Desktop,New
+C1760,2026-06-27,USA,International,18-24,Organic Search,Mobile,New
+C1737,2026-06-27,India,West,35-44,Organic Search,Mobile,New
+C1013,2026-06-28,India,North,25-34,Instagram,Desktop,New
+C1557,2026-06-28,UK,International,18-24,Google Ads,Mobile,New
+C1662,2026-06-28,India,North,35-44,LinkedIn,Mobile,New
+C1886,2026-06-28,India,East,35-44,Google Ads,Mobile,New
+C1377,2026-06-28,India,South,55+,Instagram,Mobile,New
+C1805,2026-06-29,Singapore,International,25-34,Instagram,Mobile,New
+C1432,2026-06-29,India,South,25-34,Referral,Mobile,New
+C1757,2026-06-29,UAE,International,45-54,Instagram,Desktop,New
+C1471,2026-06-29,India,West,25-34,Referral,Mobile,New
+C1739,2026-06-29,India,South,25-34,LinkedIn,Desktop,New
+C1631,2026-06-29,USA,International,55+,Google Ads,Desktop,New
+C1603,2026-06-29,Singapore,International,25-34,Referral,Mobile,New
+C1215,2026-06-29,Singapore,International,25-34,Google Ads,Mobile,New
+C1062,2026-06-30,India,South,55+,Google Ads,Desktop,New
+C1059,2026-06-30,India,West,35-44,LinkedIn,Mobile,New
+C1512,2026-07-01,India,South,35-44,Google Ads,Mobile,New
+C1878,2026-07-01,UK,International,18-24,Instagram,Mobile,New
+C1391,2026-07-01,India,South,25-34,Referral,Tablet,New
+C1378,2026-07-01,India,West,18-24,Referral,Mobile,New
+C1360,2026-07-01,India,West,35-44,Instagram,Mobile,New
+C1463,2026-07-01,India,West,45-54,Google Ads,Desktop,New
+C1895,2026-07-02,Singapore,International,25-34,LinkedIn,Mobile,New
+C1493,2026-07-03,Singapore,International,35-44,Google Ads,Mobile,New
+C1042,2026-07-04,India,South,35-44,Google Ads,Mobile,New
+C1014,2026-07-04,India,West,35-44,Google Ads,Mobile,New
+C1247,2026-07-04,India,South,35-44,LinkedIn,Mobile,New
+C1051,2026-07-04,India,West,25-34,Instagram,Mobile,New
+C1234,2026-07-04,India,West,18-24,Google Ads,Mobile,New
+C1207,2026-07-05,Singapore,International,25-34,Referral,Desktop,New
+C1714,2026-07-05,India,South,55+,Referral,Desktop,New
+C1742,2026-07-05,India,South,35-44,Instagram,Desktop,New
+C1489,2026-07-05,India,South,45-54,Google Ads,Mobile,New
+C1128,2026-07-05,India,West,18-24,Google Ads,Desktop,New
+C1320,2026-07-06,India,North,18-24,Organic Search,Desktop,New
+C1657,2026-07-06,India,South,25-34,Instagram,Desktop,New
+C1423,2026-07-06,India,East,25-34,Referral,Mobile,New
+C1089,2026-07-06,India,West,25-34,Google Ads,Mobile,New
+C1370,2026-07-07,India,South,35-44,Organic Search,Mobile,New
+C1864,2026-07-07,India,South,35-44,Instagram,Mobile,New
+C1173,2026-07-07,USA,International,35-44,Instagram,Mobile,New
+C1911,2026-07-07,Singapore,International,35-44,Instagram,Desktop,New
+C1645,2026-07-07,India,South,25-34,Google Ads,Mobile,New
+C1002,2026-07-08,UK,International,25-34,Referral,Mobile,New
+C1402,2026-07-08,India,West,25-34,Google Ads,Mobile,New
+C1836,2026-07-08,UK,International,35-44,Instagram,Desktop,New
+C1734,2026-07-08,India,North,35-44,LinkedIn,Mobile,New
+C1815,2026-07-09,India,West,18-24,Google Ads,Desktop,New
+C1602,2026-07-09,India,West,45-54,LinkedIn,Mobile,New
+C1598,2026-07-09,Singapore,International,45-54,Google Ads,Mobile,New
+C1107,2026-07-09,UK,International,35-44,Google Ads,Desktop,New
+C1050,2026-07-09,India,South,25-34,Organic Search,Mobile,New
+C1025,2026-07-09,India,South,45-54,Google Ads,Mobile,New
+C1210,2026-07-09,India,East,35-44,LinkedIn,Mobile,New
+C1766,2026-07-09,Singapore,International,25-34,Google Ads,Mobile,New
+C1112,2026-07-09,India,South,25-34,Referral,Mobile,New
+C1806,2026-07-09,USA,International,55+,Instagram,Mobile,New
+C1918,2026-07-10,India,East,25-34,Instagram,Mobile,New
+C1476,2026-07-10,India,South,25-34,Instagram,Desktop,New
+C1955,2026-07-10,India,South,35-44,Referral,Mobile,New
+C1613,2026-07-10,India,West,25-34,Google Ads,Desktop,New
+C1725,2026-07-10,India,South,45-54,LinkedIn,Desktop,New
+C1278,2026-07-10,India,East,25-34,Instagram,Desktop,New
+C1160,2026-07-10,India,North,25-34,Google Ads,Desktop,New
+C1690,2026-07-10,India,South,25-34,Referral,Desktop,New
+C1249,2026-07-11,Singapore,International,18-24,Google Ads,Mobile,New
+C1016,2026-07-11,India,North,18-24,Google Ads,Mobile,New
+C1990,2026-07-11,India,South,25-34,Referral,Mobile,New
+C1106,2026-07-11,Singapore,International,18-24,Instagram,Mobile,New
+C1213,2026-07-11,Singapore,International,25-34,Referral,Desktop,New
+C1639,2026-07-12,India,West,25-34,LinkedIn,Mobile,New
+C1559,2026-07-12,India,South,35-44,LinkedIn,Mobile,New
+C1261,2026-07-12,UAE,International,35-44,Google Ads,Desktop,New
+C1105,2026-07-13,USA,International,18-24,Instagram,Desktop,New
+C1484,2026-07-13,India,West,25-34,Instagram,Mobile,New
+C1071,2026-07-13,India,South,18-24,Instagram,Desktop,New
+C1692,2026-07-13,India,North,25-34,Organic Search,Desktop,New
+C1745,2026-07-13,India,West,18-24,Referral,Desktop,New
+C1135,2026-07-13,India,South,25-34,Organic Search,Desktop,New
+C1860,2026-07-14,India,South,35-44,LinkedIn,Mobile,New
+C1852,2026-07-14,Singapore,International,35-44,Instagram,Mobile,New
+C1596,2026-07-14,India,East,45-54,Instagram,Mobile,New
+C1686,2026-07-14,Singapore,International,25-34,Google Ads,Mobile,New
+C1591,2026-07-14,India,West,25-34,Google Ads,Desktop,New
+C1716,2026-07-14,India,East,45-54,LinkedIn,Desktop,New
+C1092,2026-07-15,India,East,25-34,Google Ads,Desktop,New
+C1472,2026-07-15,India,West,25-34,Google Ads,Mobile,New
+C1551,2026-07-15,India,West,35-44,LinkedIn,Mobile,New
+C1103,2026-07-15,UK,International,18-24,Organic Search,Mobile,New
+C1654,2026-07-15,India,East,25-34,Referral,Mobile,New
+C1428,2026-07-15,UK,International,45-54,LinkedIn,Mobile,New
+C1336,2026-07-16,India,North,35-44,Referral,Mobile,New
+C1837,2026-07-16,India,South,25-34,Organic Search,Mobile,New
+C1291,2026-07-16,India,East,25-34,LinkedIn,Mobile,New
+C1227,2026-07-16,India,East,45-54,Organic Search,Mobile,New
+C1166,2026-07-17,UAE,International,55+,Referral,Mobile,New
+C1885,2026-07-17,USA,International,35-44,LinkedIn,Mobile,New
+C1741,2026-07-18,UK,International,45-54,Google Ads,Mobile,New
+C1514,2026-07-18,USA,International,45-54,Instagram,Mobile,New
+C1028,2026-07-19,USA,International,25-34,Google Ads,Mobile,New
+C1849,2026-07-19,India,South,45-54,Referral,Mobile,New
+C1149,2026-07-19,India,North,18-24,Referral,Mobile,New
+C1867,2026-07-19,India,North,25-34,Referral,Mobile,New
+C1433,2026-07-20,India,West,25-34,LinkedIn,Desktop,New
+C1524,2026-07-20,India,South,25-34,Referral,Mobile,New
+C1302,2026-07-20,India,South,45-54,Google Ads,Mobile,New
+C1605,2026-07-20,India,South,25-34,Referral,Mobile,New
+C1794,2026-07-20,India,South,18-24,Google Ads,Desktop,New
+C1038,2026-07-21,India,North,25-34,Instagram,Tablet,New
+C1388,2026-07-21,India,South,18-24,Referral,Desktop,New
+C1482,2026-07-21,Singapore,International,25-34,Referral,Desktop,New
+C1334,2026-07-21,India,South,45-54,Google Ads,Desktop,New
+C1545,2026-07-21,India,East,25-34,Referral,Mobile,New
+C1553,2026-07-21,India,West,35-44,Referral,Mobile,New
+C1090,2026-07-22,India,East,25-34,Google Ads,Desktop,New
+C1582,2026-07-22,UK,International,35-44,Referral,Mobile,New
+C1084,2026-07-22,India,West,25-34,Instagram,Mobile,New
+C1611,2026-07-22,India,West,25-34,Google Ads,Mobile,New
+C1101,2026-07-22,India,West,25-34,Instagram,Desktop,New
+C1868,2026-07-23,India,East,25-34,Organic Search,Mobile,New
+C1589,2026-07-23,India,North,18-24,Referral,Tablet,New
+C1816,2026-07-23,India,East,18-24,Google Ads,Desktop,New
+C1590,2026-07-24,India,South,35-44,Organic Search,Desktop,New
+C1093,2026-07-24,India,North,18-24,LinkedIn,Mobile,New
+C1513,2026-07-24,India,East,25-34,Google Ads,Mobile,New
+C1459,2026-07-24,India,West,25-34,Google Ads,Desktop,New
+C1963,2026-07-24,India,West,25-34,Google Ads,Mobile,New
+C1019,2026-07-24,India,South,25-34,Referral,Mobile,New
+C1775,2026-07-25,India,West,25-34,Google Ads,Mobile,New
+C1865,2026-07-25,India,North,18-24,Organic Search,Mobile,New
+C1723,2026-07-25,UK,International,18-24,Instagram,Desktop,New
+C1361,2026-07-25,UAE,International,55+,LinkedIn,Desktop,New
+C1477,2026-07-25,India,West,25-34,LinkedIn,Mobile,New
+C1780,2026-07-26,India,South,18-24,LinkedIn,Mobile,New
+C1650,2026-07-26,UK,International,25-34,Referral,Mobile,New
+C1882,2026-07-26,India,West,45-54,Google Ads,Tablet,New
+C1297,2026-07-26,India,West,35-44,Instagram,Mobile,New
+C1560,2026-07-26,UAE,International,45-54,Instagram,Mobile,New
+C1856,2026-07-26,India,East,45-54,Instagram,Mobile,New
+C1125,2026-07-27,USA,International,35-44,Google Ads,Desktop,New
+C1146,2026-07-27,UK,International,25-34,Instagram,Mobile,New
+C1151,2026-07-27,India,South,25-34,Google Ads,Mobile,New
+C1643,2026-07-27,Singapore,International,35-44,Instagram,Desktop,New
+C1835,2026-07-27,USA,International,45-54,Referral,Mobile,New
+C1037,2026-07-28,India,North,35-44,Instagram,Mobile,New
+C1610,2026-07-28,India,North,18-24,Instagram,Mobile,New
+C1006,2026-07-28,Singapore,International,25-34,Google Ads,Mobile,New
+C1232,2026-07-28,India,South,45-54,Google Ads,Desktop,New
+C1829,2026-07-29,India,South,35-44,Google Ads,Desktop,New
+C1668,2026-07-29,India,East,25-34,Instagram,Mobile,New
+C1427,2026-07-30,India,South,45-54,Organic Search,Mobile,New
+C1492,2026-07-30,UAE,International,25-34,Google Ads,Tablet,New
+C1504,2026-07-30,India,South,35-44,Instagram,Mobile,New
+C1396,2026-08-01,UK,International,25-34,Referral,Desktop,New
+C1921,2026-08-01,UAE,International,35-44,LinkedIn,Tablet,New
+C1558,2026-08-01,India,South,25-34,Google Ads,Mobile,New
+C1812,2026-08-02,USA,International,18-24,LinkedIn,Mobile,New
+C1781,2026-08-02,India,West,45-54,Google Ads,Desktop,New
+C1517,2026-08-03,India,North,35-44,Referral,Mobile,New
+C1904,2026-08-03,India,South,18-24,LinkedIn,Desktop,New
+C1035,2026-08-04,India,West,18-24,Google Ads,Mobile,New
+C1375,2026-08-04,UAE,International,18-24,Instagram,Mobile,New
+C1362,2026-08-05,UAE,International,25-34,Instagram,Mobile,New
+C1358,2026-08-05,UK,International,25-34,Organic Search,Mobile,New
+C1565,2026-08-05,India,West,35-44,Google Ads,Tablet,New
+C1389,2026-08-05,India,South,45-54,Referral,Desktop,New
+C1304,2026-08-06,India,West,25-34,Referral,Mobile,New
+C1828,2026-08-06,India,East,25-34,Google Ads,Desktop,New
+C1048,2026-08-06,India,South,25-34,Organic Search,Desktop,New
+C1579,2026-08-06,India,South,35-44,Organic Search,Mobile,New
+C1364,2026-08-06,India,West,18-24,Instagram,Desktop,New
+C1740,2026-08-07,India,North,25-34,LinkedIn,Desktop,New
+C1095,2026-08-07,India,South,35-44,Instagram,Mobile,New
+C1179,2026-08-07,India,North,25-34,Google Ads,Mobile,New
+C1220,2026-08-08,USA,International,25-34,LinkedIn,Desktop,New
+C1592,2026-08-08,India,West,25-34,LinkedIn,Tablet,New
+C1345,2026-08-09,India,West,25-34,LinkedIn,Desktop,New
+C1843,2026-08-09,India,North,35-44,Instagram,Mobile,New
+C1202,2026-08-09,India,West,25-34,Referral,Mobile,New
+C1067,2026-08-09,UAE,International,25-34,Google Ads,Mobile,New
+C1840,2026-08-10,India,South,25-34,Referral,Mobile,New
+C1153,2026-08-11,India,South,18-24,Referral,Tablet,New
+C1943,2026-08-11,India,South,35-44,Google Ads,Mobile,New
+C1642,2026-08-11,Singapore,International,35-44,Instagram,Mobile,New
+C1529,2026-08-11,UAE,International,35-44,LinkedIn,Mobile,New
+C1324,2026-08-11,India,West,18-24,LinkedIn,Mobile,New
+C1733,2026-08-12,India,East,25-34,LinkedIn,Mobile,New
+C1969,2026-08-12,UAE,International,55+,Instagram,Tablet,New
+C1530,2026-08-12,India,East,25-34,Organic Search,Mobile,New
+C1715,2026-08-12,India,North,18-24,Organic Search,Mobile,New
+C1669,2026-08-12,Singapore,International,25-34,Google Ads,Desktop,New
+C1804,2026-08-12,India,West,35-44,Google Ads,Mobile,New
+C1527,2026-08-13,USA,International,25-34,Instagram,Mobile,New
+C1586,2026-08-13,UAE,International,25-34,Referral,Mobile,New
+C1452,2026-08-13,India,West,25-34,Google Ads,Mobile,New
+C1577,2026-08-13,India,South,55+,LinkedIn,Desktop,New
+C1264,2026-08-13,India,North,35-44,Organic Search,Mobile,New
+C1061,2026-08-13,India,South,25-34,Instagram,Mobile,New
+C1862,2026-08-14,India,West,35-44,Referral,Desktop,New
+C1438,2026-08-14,India,West,18-24,Google Ads,Mobile,New
+C1421,2026-08-14,India,North,35-44,Organic Search,Mobile,New
+C1499,2026-08-14,USA,International,25-34,LinkedIn,Mobile,New
+C1024,2026-08-14,India,East,18-24,Instagram,Desktop,New
+C1693,2026-08-15,UK,International,25-34,Google Ads,Desktop,New
+C1491,2026-08-15,India,South,25-34,Instagram,Desktop,New
+C1722,2026-08-15,India,West,25-34,Instagram,Mobile,New
+C1470,2026-08-15,India,East,25-34,Organic Search,Mobile,New
+C1409,2026-08-16,India,North,35-44,Google Ads,Tablet,New
+C1764,2026-08-16,USA,International,18-24,Organic Search,Desktop,New
+C1286,2026-08-16,India,West,25-34,Organic Search,Desktop,New
+C1754,2026-08-16,India,North,25-34,Google Ads,Desktop,New
+C1181,2026-08-16,India,South,25-34,Google Ads,Mobile,New
+C1680,2026-08-16,India,South,18-24,Google Ads,Desktop,New
+C1348,2026-08-16,India,South,25-34,Organic Search,Mobile,New
+C1382,2026-08-16,India,East,25-34,Instagram,Desktop,New
+C1936,2026-08-17,USA,International,35-44,Referral,Desktop,New
+C1081,2026-08-17,India,South,45-54,Referral,Desktop,New
+C1319,2026-08-17,India,North,25-34,Referral,Mobile,New
+C1694,2026-08-18,USA,International,18-24,Organic Search,Mobile,New
+C1926,2026-08-18,India,North,25-34,Instagram,Mobile,New
+C1571,2026-08-19,UK,International,25-34,Google Ads,Mobile,New
+C1949,2026-08-19,India,West,18-24,LinkedIn,Mobile,New
+C1763,2026-08-19,India,South,25-34,LinkedIn,Mobile,New
+C1965,2026-08-19,India,South,18-24,Google Ads,Desktop,New
+C1640,2026-08-19,India,South,25-34,Instagram,Desktop,New
+C1383,2026-08-19,USA,International,35-44,Instagram,Mobile,New
+C1776,2026-08-20,India,South,25-34,Instagram,Mobile,New
+C1293,2026-08-20,India,East,25-34,Referral,Mobile,New
+C1340,2026-08-20,India,East,35-44,Instagram,Desktop,New
+C1671,2026-08-20,India,South,18-24,Instagram,Desktop,New
+C1448,2026-08-21,UK,International,35-44,Google Ads,Mobile,New
+C1274,2026-08-21,UK,International,35-44,LinkedIn,Mobile,New
+C1649,2026-08-22,India,West,25-34,Referral,Mobile,New
+C1515,2026-08-22,India,West,25-34,Referral,Mobile,New
+C1503,2026-08-22,India,East,18-24,Instagram,Desktop,New
+C1683,2026-08-22,India,South,25-34,Instagram,Mobile,New
+C1684,2026-08-22,India,North,25-34,Google Ads,Mobile,New
+C1451,2026-08-22,India,South,45-54,Google Ads,Mobile,New
+C1999,2026-08-22,India,West,18-24,Referral,Desktop,New
+C1195,2026-08-22,UK,International,18-24,Organic Search,Mobile,New
+C1751,2026-08-22,India,South,18-24,LinkedIn,Tablet,New
+C1200,2026-08-22,India,West,25-34,Organic Search,Mobile,New
+C1609,2026-08-23,USA,International,25-34,Google Ads,Mobile,New
+C1466,2026-08-23,India,West,18-24,Organic Search,Mobile,New
+C1853,2026-08-23,India,West,55+,Google Ads,Tablet,New
+C1337,2026-08-23,UAE,International,35-44,Instagram,Mobile,New
+C1208,2026-08-24,Singapore,International,25-34,Google Ads,Desktop,New
+C1355,2026-08-24,India,North,18-24,Organic Search,Mobile,New
+C1861,2026-08-24,India,South,35-44,Instagram,Mobile,New
+C1046,2026-08-24,India,South,25-34,Instagram,Mobile,New
+C1797,2026-08-24,India,West,35-44,Organic Search,Mobile,New
+C1417,2026-08-24,India,South,25-34,Google Ads,Tablet,New
+C1064,2026-08-24,India,South,45-54,Google Ads,Mobile,New
+C1959,2026-08-25,USA,International,25-34,LinkedIn,Mobile,New
+C1325,2026-08-25,Singapore,International,25-34,Google Ads,Mobile,New
+C1404,2026-08-25,India,West,18-24,Organic Search,Mobile,New
+C1947,2026-08-25,UK,International,25-34,Referral,Desktop,New
+C1441,2026-08-25,India,West,35-44,Instagram,Mobile,New
+C1012,2026-08-26,UK,International,25-34,Organic Search,Desktop,New
+C1594,2026-08-27,India,South,35-44,Organic Search,Mobile,New
+C1851,2026-08-27,Singapore,International,25-34,Organic Search,Mobile,New
+C1141,2026-08-27,UAE,International,18-24,Google Ads,Mobile,New
+C1914,2026-08-27,USA,International,25-34,Referral,Mobile,New
+C1894,2026-08-27,India,South,25-34,LinkedIn,Desktop,New
+C1772,2026-08-28,India,South,25-34,Instagram,Mobile,New
+C1555,2026-08-28,India,West,25-34,Organic Search,Desktop,New
+C1265,2026-08-29,UK,International,18-24,Organic Search,Desktop,New
+C1347,2026-08-29,India,North,25-34,Instagram,Mobile,New
+C1145,2026-08-30,India,South,25-34,Organic Search,Mobile,New
+C1511,2026-08-30,India,North,35-44,Referral,Mobile,New
+C1356,2026-08-30,India,West,25-34,Google Ads,Desktop,New
+C1820,2026-08-31,UK,International,35-44,Organic Search,Mobile,New
+C1691,2026-08-31,India,East,25-34,Instagram,Mobile,New
+C1161,2026-08-31,India,North,25-34,Instagram,Mobile,New
+C1401,2026-08-31,India,West,18-24,Google Ads,Mobile,New
+C1810,2026-08-31,USA,International,25-34,Organic Search,Desktop,New
