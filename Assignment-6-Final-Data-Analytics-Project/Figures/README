@@ -1,0 +1,33 @@
+
+# Figures – Data Visualizations
+
+## Overview
+This folder contains the charts, graphs, and visualizations created during the Exploratory Data Analysis (EDA) of the Final Data Analytics Project.
+
+These figures help represent important information from the dataset and make data patterns, trends, and relationships easier to understand.
+
+## Visualizations Included
+- Line Chart – To analyze trends over time.
+- Bar Chart – To compare different categories.
+- Pie Chart – To represent proportions and percentages.
+- Histogram – To understand data distributions.
+- Scatter Plot – To identify relationships between variables.
+- Correlation Heatmap – To visualize correlations between numerical variables.
+
+## Tools and Libraries Used
+- Python
+- Matplotlib
+- Seaborn
+- Pandas
+
+## Purpose
+To present analytical findings visually and communicate important patterns and trends identified during data analysis.
+
+## Files Included
+- Chart images (.png or .jpg)
+- EDA visualizations
+- Statistical graphs
+- Correlation plots
+
+## Author
+**Nikhil Kankatri**
