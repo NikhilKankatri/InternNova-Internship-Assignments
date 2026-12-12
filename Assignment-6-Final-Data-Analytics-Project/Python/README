@@ -1,0 +1,64 @@
+
+# Python – Data Analytics and Exploratory Data Analysis
+
+## Overview
+This folder contains the Python scripts and Jupyter Notebooks developed for Assignment 6 – Final Data Analytics Project.
+
+Python is used to clean, process, analyze, and visualize the selected dataset to identify meaningful patterns and business insights.
+
+## Tasks Performed
+
+### 1. Data Inspection
+- Loaded the dataset using Pandas.
+- Checked dataset dimensions.
+- Inspected columns and data types.
+- Generated descriptive statistics.
+
+### 2. Data Cleaning
+- Identified missing values.
+- Handled missing data.
+- Checked and removed duplicate records where required.
+- Corrected data types and incorrect values.
+
+### 3. Exploratory Data Analysis (EDA)
+- Calculated mean, median, and mode.
+- Analyzed variance and standard deviation.
+- Performed correlation analysis.
+- Identified outliers where applicable.
+- Examined important trends and patterns.
+
+### 4. Data Visualization
+Created visualizations using:
+- Matplotlib
+- Seaborn
+
+Charts include:
+- Line Chart
+- Bar Chart
+- Pie Chart
+- Histogram
+- Scatter Plot
+- Correlation Heatmap
+
+### 5. Business Insights
+- Identified important findings from the dataset.
+- Analyzed high- and low-performing areas.
+- Generated insights to support business recommendations.
+
+## Libraries Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Files Included
+- Python scripts (.py)
+- Jupyter Notebooks (.ipynb)
+- Supporting analysis files
+
+## Objective
+To apply Python programming and data analytics concepts to transform raw data into meaningful information and support data-driven decision-making.
+
+## Author
+**Nikhil Kankatri**
