@@ -1,0 +1,44 @@
+
+# Excel – Data Analysis
+
+## Overview
+This folder contains the Excel files used for data analysis as part of Assignment 6 – Final Data Analytics Project.
+
+Microsoft Excel is used to organize, clean, analyze, and summarize data to identify meaningful patterns and trends.
+
+## Tasks Performed
+- Imported and inspected the dataset.
+- Cleaned and organized data.
+- Identified and handled missing values.
+- Checked and removed duplicate records where required.
+- Used Excel formulas for calculations.
+- Performed data analysis using PivotTables.
+- Created charts and visualizations.
+- Identified important trends and patterns.
+
+## Excel Concepts Used
+- Sorting and Filtering
+- Data Cleaning
+- PivotTables
+- PivotCharts
+- SUM and AVERAGE
+- COUNT and COUNTIF
+- SUMIF and SUMIFS
+- VLOOKUP and XLOOKUP
+- Conditional Formatting
+- Charts and Graphs
+
+## Purpose
+To analyze data using Excel and generate useful information that supports the overall data analytics project.
+
+## Files Included
+- Excel workbook (.xlsx)
+- Data analysis sheets
+- PivotTables and charts
+- Supporting Excel files
+
+## Tool Used
+- Microsoft Excel
+
+## Author
+**Nikhil Kankatri**
