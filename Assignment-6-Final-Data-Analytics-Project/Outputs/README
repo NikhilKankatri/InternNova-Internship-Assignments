@@ -1,0 +1,35 @@
+
+# Outputs – Data Analytics Results
+
+## Overview
+This folder contains the output files generated during the Final Data Analytics Project.
+
+These outputs represent the results obtained from data cleaning, exploratory data analysis (EDA), statistical analysis, and data processing using Python and other analytical tools.
+
+## Outputs Included
+- Cleaned datasets.
+- Data analysis results.
+- Descriptive statistical summaries.
+- Missing-value analysis results.
+- Correlation analysis results.
+- Data processing outputs.
+- Generated reports and supporting files.
+
+## Purpose
+To store and organize the results generated throughout the data analytics process for further analysis, visualization, and documentation.
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+- Microsoft Excel
+
+## File Formats
+- CSV (.csv)
+- Excel (.xlsx)
+- Text (.txt)
+- Images (.png or .jpg)
+
+## Author
+**Nikhil Kankatri**
