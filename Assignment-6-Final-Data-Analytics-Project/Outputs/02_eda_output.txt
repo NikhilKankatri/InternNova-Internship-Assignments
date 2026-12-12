@@ -1,0 +1,251 @@
+=== 1. DESCRIPTIVE STATISTICS ===
+
+Transactions (numeric):
+              count     mean      std    min    25%      50%      75%      max
+Quantity   2,161.00     1.95     0.81   1.00   1.00     2.00     3.00     3.00
+Unit_Price 2,161.00   984.89   681.03 499.00 499.00   999.00   999.00 2,499.00
+Discount   2,161.00    25.72    42.10 -50.00   0.00     0.00    50.00   150.00
+Revenue    2,161.00 1,902.20 1,659.76 349.00 973.00 1,447.00 2,449.00 7,497.00
+
+User activity (numeric):
+                   count  mean   std  min   25%   50%   75%    max
+Login_Count     5,392.00  2.52  1.12 1.00  2.00  3.00  4.00   4.00
+Session_Minutes 5,392.00 63.26 32.95 8.00 34.00 63.00 92.00 120.00
+
+Marketing campaigns (numeric):
+                  count      mean      std      min      25%       50%       75%       max
+Impressions    1,215.00 11,153.90 4,785.89 3,060.00 7,461.00 10,070.00 14,114.00 26,441.00
+Clicks         1,215.00    533.90   252.56    65.00   341.50    476.00    678.50  1,510.00
+Signups        1,215.00     80.40    41.77     8.00    49.00     75.00    102.00    248.00
+Campaign_Spend 1,215.00    609.13   271.50   152.01   359.10    631.89    836.87  1,264.82
+
+Categorical counts (customers):
+Country: {'India': '693 (69.3%)', 'USA': '90 (9.0%)', 'UK': '89 (8.9%)', 'UAE': '73 (7.3%)', 'Singapore': '55 (5.5%)'}
+Region: {'International': '307 (30.7%)', 'South': '278 (27.8%)', 'West': '174 (17.4%)', 'North': '134 (13.4%)', 'East': '107 (10.7%)'}
+Age_Group: {'25-34': '416 (41.6%)', '35-44': '234 (23.4%)', '18-24': '186 (18.6%)', '45-54': '114 (11.4%)', '55+': '50 (5.0%)'}
+Acquisition_Channel: {'Google Ads': '270 (27.0%)', 'Instagram': '231 (23.1%)', 'Referral': '201 (20.1%)', 'Organic Search': '152 (15.2%)', 'LinkedIn': '145 (14.5%)', 'Unknown': '1 (0.1%)'}
+Device: {'Mobile': '610 (61.0%)', 'Desktop': '330 (33.0%)', 'Tablet': '59 (5.9%)', 'Unknown': '1 (0.1%)'}
+Customer_Type: {'New': '1000 (100.0%)'}
+
+Headline numbers:
+Customers 1,000 | transactions 2,161 | revenue 4,110,656 | avg transaction 1,902.20 | median 1,447
+Buying customers 868 (86.8%) | non-buyers 132
+
+=== 2. GROUP ANALYSIS ===
+
+By product:
+            Transactions  Revenue  Avg_Revenue  Avg_Qty  Rev_Share_%  Txn_Share_%
+Product                                                                          
+Enterprise           329  1611352     4,897.73     1.97        39.20        15.22
+Pro                  784  1507471     1,922.79     1.95        36.67        36.28
+Starter             1048   991833       946.41     1.95        24.13        48.50
+
+By payment status:
+                size      sum  share_%
+Payment_Status                        
+Cancelled         97   210105     5.11
+Paid            2011  3801377    92.48
+Refunded          53    99174     2.41
+
+Payment status share of transactions by product (%):
+Payment_Status  Cancelled  Paid  Refunded
+Product                                  
+Enterprise           5.78 91.79      2.43
+Pro                  4.97 92.22      2.81
+Starter              3.72 94.08      2.19
+
+Revenue by Region (buyers only):
+               Customers  Transactions  Revenue  Avg_Txn  Rev_per_buyer  Rev_Share_%
+Region                                                                              
+International        272           672  1254028 1,866.11       4,610.40        30.51
+South                242           626  1167554 1,865.10       4,824.60        28.40
+West                 151           363   689973 1,900.75       4,569.36        16.78
+North                113           268   557701 2,080.97       4,935.41        13.57
+East                  90           232   441400 1,902.59       4,904.44        10.74
+
+Revenue by Acquisition_Channel (buyers only):
+                     Customers  Transactions  Revenue  Avg_Txn  Rev_per_buyer  Rev_Share_%
+Acquisition_Channel                                                                       
+Google Ads                 239           611  1168396 1,912.27       4,888.69        28.42
+Instagram                  201           505   942518 1,866.37       4,689.14        22.93
+Referral                   171           398   761337 1,912.91       4,452.26        18.52
+LinkedIn                   131           316   622486 1,969.89       4,751.80        15.14
+Organic Search             125           330   615520 1,865.21       4,924.16        14.97
+Unknown                      1             1      399   399.00         399.00         0.01
+
+Revenue by Device (buyers only):
+         Customers  Transactions  Revenue  Avg_Txn  Rev_per_buyer  Rev_Share_%
+Device                                                                        
+Mobile         529          1289  2486855 1,929.29       4,701.05        60.50
+Desktop        284           739  1366318 1,848.87       4,810.98        33.24
+Tablet          55           133   257483 1,935.96       4,681.51         6.26
+
+Revenue by Age_Group (buyers only):
+           Customers  Transactions  Revenue  Avg_Txn  Rev_per_buyer  Rev_Share_%
+Age_Group                                                                       
+25-34            352           819  1494710 1,825.04       4,246.34        36.36
+35-44            207           505   992514 1,965.37       4,794.75        24.14
+18-24            163           423   850251 2,010.05       5,216.26        20.68
+45-54            100           287   538702 1,877.01       5,387.02        13.11
+55+               46           127   234479 1,846.29       5,097.37         5.70
+
+Revenue by Country (buyers only):
+           Customers  Transactions  Revenue  Avg_Txn  Rev_per_buyer  Rev_Share_%
+Country                                                                         
+India            596          1489  2856628 1,918.49       4,793.00        69.49
+USA               80           214   405857 1,896.53       5,073.21         9.87
+UK                78           179   324445 1,812.54       4,159.55         7.89
+UAE               67           164   291971 1,780.31       4,357.78         7.10
+Singapore         47           115   231755 2,015.26       4,930.96         5.64
+
+Customers and buying rate by Acquisition_Channel:
+                     Customers  Buyers  Buy_rate_%
+Acquisition_Channel                               
+Google Ads                 270     239       88.52
+Instagram                  231     201       87.01
+Referral                   201     171       85.07
+Organic Search             152     125       82.24
+LinkedIn                   145     131       90.34
+Unknown                      1       1      100.00
+
+=== 3. TIME TRENDS ===
+         Transactions  Revenue  Avg_Txn  Customers_signed_up  MoM_growth_%
+Month                                                                     
+2026-01            61   128001 2,098.38                  128           NaN
+2026-02           148   306112 2,068.32                  116        139.15
+2026-03           259   486946 1,880.10                  114         59.07
+2026-04           309   615315 1,991.31                  126         26.36
+2026-05           250   479073 1,916.29                  130        -22.14
+2026-06           274   456977 1,667.80                  126         -4.61
+2026-07           304   585384 1,925.61                  137         28.10
+2026-08           556  1052848 1,893.61                  123         79.86
+
+Enterprise transactions per month: {'2026-01': 12, '2026-02': 28, '2026-03': 38, '2026-04': 48, '2026-05': 39, '2026-06': 33, '2026-07': 48, '2026-08': 83}
+
+Revenue by month and product:
+Product  Enterprise     Pro  Starter
+Month                               
+2026-01       54553   46578    26870
+2026-02      146791   94979    64342
+2026-03      183976  161337   141633
+2026-04      253898  226494   134923
+2026-05      201319  169128   108626
+2026-06      128923  197499   130555
+2026-07      238804  207540   139040
+2026-08      403088  403916   245844
+
+=== 4. DISCOUNT ANALYSIS ===
+          Transactions  Avg_Qty  Avg_Revenue  Revenue
+Discount                                             
+-50                  1     2.00     4,998.00     4998
+ 0                1335     1.94     1,944.88  2596413
+ 25                251     1.93     1,815.70   455741
+ 50                274     1.93     1,856.82   508770
+ 100               187     2.04     1,839.14   343919
+ 150               113     2.08     1,777.12   200815
+Discounted transactions: 825 (38.2%) | total discount given: 55,625
+Discount by product (share of discounted transactions %):
+{'Enterprise': 36.8, 'Pro': 38.3, 'Starter': 38.5}
+
+=== 5. CORRELATION ANALYSIS ===
+
+Transaction level:
+            Quantity  Unit_Price  Discount  Revenue
+Quantity        1.00        0.01      0.04     0.49
+Unit_Price      0.01        1.00     -0.01     0.81
+Discount        0.04       -0.01      1.00    -0.03
+Revenue         0.49        0.81     -0.03     1.00
+
+Customer level (all 1,000 customers):
+              Transactions  Revenue  Logins  Avg_Session  Sessions
+Transactions          1.00     0.78    0.05        -0.04      0.05
+Revenue               0.78     1.00    0.04        -0.05      0.04
+Logins                0.05     0.04    1.00        -0.02      0.92
+Avg_Session          -0.04    -0.05   -0.02         1.00     -0.03
+Sessions              0.05     0.04    0.92        -0.03      1.00
+
+Marketing level (daily campaign rows):
+                Impressions  Clicks  Signups  Campaign_Spend
+Impressions            1.00    0.89     0.68            0.57
+Clicks                 0.89    1.00     0.85            0.34
+Signups                0.68    0.85     1.00            0.08
+Campaign_Spend         0.57    0.34     0.08            1.00
+
+Spearman, Revenue vs Logins (customer level): 0.049
+
+=== 6. ENGAGEMENT ===
+              Sessions  Logins  Avg_Session_Min
+Feature_Used                                   
+Settings          1105    2747            62.87
+Dashboard         1079    2737            62.88
+Reports           1099    2730            64.19
+Analytics         1076    2715            63.65
+Export            1033    2662            62.67
+
+Buyers vs non-buyers:
+           Customers  Avg_Logins  Avg_Session  Avg_Sessions
+Buyer                                                      
+Buyer            868       13.75        63.28          5.45
+Non-buyer        132       12.52        64.71          5.03
+
+Revenue per customer by login quartile:
+             Customers  Avg_Revenue  Buy_rate
+Logins_band                                  
+Q1 lowest          300     4,120.54     83.67
+Q2                 231     3,824.81     87.88
+Q3                 246     3,966.10     89.02
+Q4 highest         223     4,552.92     87.44
+
+Activity per customer: min 1 max 15 mean 5.39
+
+=== 7. MARKETING EFFICIENCY BY CHANNEL ===
+                    Spend  Impressions  Clicks  Signups  CTR_%  Signup_rate_%  Cost_per_click  Cost_per_signup
+Channel                                                                                                       
+Referral        60,769.15      1450220   86051    17058   5.93          19.82            0.71             3.56
+Organic Search  96,671.53      2424011  130926    21983   5.40          16.79            0.74             4.40
+Google Ads     219,658.97      4450894  215577    30971   4.84          14.37            1.02             7.09
+Instagram      157,725.30      3167949  144190    19285   4.55          13.37            1.09             8.18
+LinkedIn       205,271.23      2058914   71946     8385   3.49          11.65            2.85            24.48
+Total spend 740,096.18 | total campaign signups 97,682 vs 1,000 customers in customer file
+
+Spend per customer in the customer file:
+                    Spend  Customers_in_file  Spend_per_customer
+Channel                                                         
+Referral        60,769.15                201              302.33
+Organic Search  96,671.53                152              636.00
+Instagram      157,725.30                231              682.79
+Google Ads     219,658.97                270              813.55
+LinkedIn       205,271.23                145            1,415.66
+
+Revenue earned per rupee of marketing spend:
+                    Spend  Revenue_from_channel  Revenue_per_spend
+Channel                                                           
+Referral        60,769.15                761337              12.53
+Organic Search  96,671.53                615520               6.37
+Instagram      157,725.30                942518               5.98
+Google Ads     219,658.97               1168396               5.32
+LinkedIn       205,271.23                622486               3.03
+
+=== 8. OUTLIERS (IQR rule: below Q1-1.5*IQR or above Q3+1.5*IQR) ===
+Transaction Revenue: Q1=973.0 Q3=2,449.0 IQR=1,476.0 fences=(-1,241.0, 4,663.0) -> 215 outliers (9.9%), max=7,497.0
+   outlier rows by product: {'Enterprise': 215} | by quantity: {2: 111, 3: 104}
+  Revenue within Starter: Q1=499.0 Q3=1,447.0 IQR=948.0 fences=(-923.0, 2,869.0) -> 0 outliers (0.0%), max=1,497.0
+  Revenue within Pro: Q1=999.0 Q3=2,897.0 IQR=1,898.0 fences=(-1,848.0, 5,744.0) -> 0 outliers (0.0%), max=2,997.0
+  Revenue within Enterprise: Q1=2,499.0 Q3=7,447.0 IQR=4,948.0 fences=(-4,923.0, 14,869.0) -> 0 outliers (0.0%), max=7,497.0
+Session_Minutes: Q1=34.0 Q3=92.0 IQR=58.0 fences=(-53.0, 179.0) -> 0 outliers (0.0%), max=120.0
+Login_Count: Q1=2.0 Q3=4.0 IQR=2.0 fences=(-1.0, 7.0) -> 0 outliers (0.0%), max=4.0
+Campaign_Spend: Q1=359.1 Q3=836.9 IQR=477.8 fences=(-357.6, 1,553.5) -> 0 outliers (0.0%), max=1,264.8
+Impressions: Q1=7,461.0 Q3=14,114.0 IQR=6,653.0 fences=(-2,518.5, 24,093.5) -> 10 outliers (0.8%), max=26,441.0
+Revenue per buying customer: Q1=1,998.0 Q3=6,392.0 IQR=4,394.0 fences=(-4,593.0, 12,983.0) -> 31 outliers (3.6%), max=26,435.0
+Sessions per customer: Q1=4.0 Q3=7.0 IQR=3.0 fences=(-0.5, 11.5) -> 14 outliers (1.4%), max=15.0
+
+Top 5 customers by revenue:
+    Customer_ID         Region Acquisition_Channel  Transactions   Revenue
+163       C1058          North      Organic Search          7.00 26,435.00
+391       C1425          North          Google Ads          9.00 24,335.00
+488       C1055           West            Referral          6.00 23,914.00
+661       C1479           East            LinkedIn          8.00 19,008.00
+97        C1588  International          Google Ads          5.00 17,737.00
+Top 10% of buying customers give 27.2% of revenue
+Revenue per buying customer: mean 4735.78 median 3497.0
+Transactions per buying customer: {'count': 868.0, 'mean': 2.49, 'std': 1.34, 'min': 1.0, '25%': 1.0, '50%': 2.0, '75%': 3.0, 'max': 9.0}

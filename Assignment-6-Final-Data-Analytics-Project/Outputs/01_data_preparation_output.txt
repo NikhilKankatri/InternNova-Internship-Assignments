@@ -1,0 +1,116 @@
+=== 1. DATA INSPECTION ===
+
+--- customers: 1001 rows x 8 columns ---
+Customer_ID Signup_Date Country        Region Age_Group Acquisition_Channel  Device Customer_Type
+      C1846  2026-01-02   India         North     25-34           Instagram Desktop           New
+      C1465  2026-01-02     USA International     25-34           Instagram  Mobile           New
+      C1845  2026-01-02     USA International     18-24      Organic Search  Mobile           New
+
+--- transactions: 2161 rows x 9 columns ---
+Transaction_ID Customer_ID Transaction_Date Product  Quantity  Unit_Price  Discount  Revenue Payment_Status
+        T00001       C1846       2026-02-08     Pro         1         999         0      999           Paid
+        T00002       C1846       2026-02-06     Pro         3         999         0     2997           Paid
+        T00003       C1465       2026-01-21 Starter         3         499         0     1497           Paid
+
+--- user_activity: 5392 rows x 6 columns ---
+Activity_ID Customer_ID Activity_Date  Login_Count  Session_Minutes Feature_Used
+     A00001       C1846    2026-01-12            1              109    Analytics
+     A00002       C1846    2026-01-11            4               35    Dashboard
+     A00003       C1846    2026-01-28            4               94       Export
+
+--- marketing_campaigns: 1215 rows x 7 columns ---
+Campaign_ID Campaign_Date    Channel  Impressions  Clicks  Signups  Campaign_Spend
+     M00001    2026-01-01 Google Ads        15914     678       81          925.91
+     M00002    2026-01-01  Instagram        11314     508       44          699.06
+     M00003    2026-01-01   LinkedIn         8868     293       36          969.11
+
+=== 2. COLUMNS AND DATA TYPES (as read from the CSV) ===
+
+customers:
+Customer_ID            str
+Signup_Date            str
+Country                str
+Region                 str
+Age_Group              str
+Acquisition_Channel    str
+Device                 str
+Customer_Type          str
+
+transactions:
+Transaction_ID        str
+Customer_ID           str
+Transaction_Date      str
+Product               str
+Quantity            int64
+Unit_Price          int64
+Discount            int64
+Revenue             int64
+Payment_Status        str
+
+user_activity:
+Activity_ID          str
+Customer_ID          str
+Activity_Date        str
+Login_Count        int64
+Session_Minutes    int64
+Feature_Used         str
+
+marketing_campaigns:
+Campaign_ID           str
+Campaign_Date         str
+Channel               str
+Impressions         int64
+Clicks              int64
+Signups             int64
+Campaign_Spend    float64
+
+=== 3. MISSING VALUES ===
+customers: total missing = 2 {'Acquisition_Channel': 1, 'Device': 1}
+transactions: total missing = 0 
+user_activity: total missing = 0 
+marketing_campaigns: total missing = 0 
+
+Rows with a missing value:
+Customer_ID Signup_Date Country Region Age_Group Acquisition_Channel Device Customer_Type
+      C1150  2026-01-15   India  North     35-44                 NaN Mobile           New
+      C1100  2026-02-03   India   West     35-44            LinkedIn    NaN           New
+
+=== 4. DUPLICATES ===
+customers: duplicate rows = 1, duplicate IDs = 1
+transactions: duplicate rows = 0, duplicate IDs = 0
+user_activity: duplicate rows = 0, duplicate IDs = 0
+marketing_campaigns: duplicate rows = 0, duplicate IDs = 0
+
+Duplicate customer rows:
+Customer_ID Signup_Date Country Region Age_Group Acquisition_Channel Device Customer_Type
+      C1369  2026-01-06   India   West     35-44            LinkedIn Mobile           New
+      C1369  2026-01-06   India   West     35-44            LinkedIn Mobile           New
+
+=== 5. INCORRECT / INCONSISTENT RECORDS ===
+Discount values: [-50, 0, 25, 50, 100, 150]
+Negative discount rows: 1
+Transaction_ID Customer_ID Transaction_Date    Product  Quantity  Unit_Price  Discount  Revenue Payment_Status  Revenue_Calculated
+        T00041       C1170       2026-02-03 Enterprise         2        2499       -50     4998           Paid                5048
+Rows where Revenue != Quantity x Unit_Price - Discount: 2
+Transaction_ID Customer_ID Transaction_Date    Product  Quantity  Unit_Price  Discount  Revenue Payment_Status  Revenue_Calculated
+        T00011       C1104       2026-03-07        Pro         1         999         0     1499           Paid                 999
+        T00041       C1170       2026-02-03 Enterprise         2        2499       -50     4998           Paid                5048
+Product -> Unit_Price pairs: {'Enterprise': 2499, 'Pro': 999, 'Starter': 499}
+Payment_Status values: {'Paid': 2011, 'Cancelled': 97, 'Refunded': 53}
+Orphan Customer_IDs in transactions: 0 | in user_activity: 0
+Marketing rows with Clicks > Impressions: 0 | Signups > Clicks: 0
+Date ranges: signup 2026-01-02 to 2026-08-31 | transactions 2026-01-05 to 2026-08-31
+
+=== 6. CLEANING ===
+Customers: removed 1 duplicate row -> 1000 customers
+Customers.Acquisition_Channel: 1 blank filled with 'Unknown'
+Customers.Device: 1 blank filled with 'Unknown'
+Transactions: 2 rows flagged Revenue_Check = 'Check' and 1 flagged Negative discount; kept (flagged, not deleted) so totals match the source file
+Date columns converted to datetime.
+
+=== 7. PREPARATION FOR ANALYSIS (joined analysis tables) ===
+Transactions joined with customers: (2161, 19) | missing Region after join: 0
+Customer-level table: (1000, 13)
+Customers with no transaction: 132
+
+Saved: customers_clean, transactions_clean, user_activity_clean, marketing_campaigns_clean, customer_level_analysis (all in data/)
